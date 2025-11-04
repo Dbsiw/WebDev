@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>캠핑장 상세 - 상품 리스트형</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#ff6b35;--muted:#777;--card:#fff;--bg:#f8f9fb;--border:#e5e5e5}
+    *{box-sizing:border-box}
+    body{font-family:Inter,'Noto Sans KR',sans-serif;margin:0;background:var(--bg);color:#111}
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+    .container{max-width:640px;margin:0 auto;padding-bottom:100px}
+
+    /* header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;background:#fff;border-bottom:1px solid var(--border)}
+    .logo{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--accent)}
+    .icon-btn{background:none;border:none;cursor:pointer;font-size:18px}
+
+    /* image */
+    .top-image{position:relative}
+    .top-image img{width:100%;height:240px;object-fit:cover}
+    .view-count{position:absolute;bottom:10px;left:10px;background:rgba(0,0,0,0.45);color:#fff;padding:4px 10px;border-radius:12px;font-size:13px}
+
+    /* info */
+    .info{background:#fff;padding:16px;border-bottom:1px solid var(--border)}
+    .info h1{margin:0;font-size:20px}
+    .address{color:var(--muted);font-size:14px;margin-top:4px}
+    .contact{margin-top:6px;color:var(--muted);font-size:14px}
+
+    .facilities{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .facilities div{background:#f5f5f7;border-radius:20px;padding:6px 10px;font-size:13px;color:var(--muted)}
+
+    /* description */
+    .desc{background:#fff;padding:16px;border-bottom:1px solid var(--border)}
+    .desc h2{margin-top:0;font-size:16px}
+    .event{color:var(--accent);font-size:14px;font-weight:600;margin-bottom:6px}
+    .desc p{margin:0;color:#333;line-height:1.6;font-size:14px}
+    .more{color:var(--accent);font-weight:600;margin-top:8px;cursor:pointer;font-size:13px}
+
+    /* booking select */
+    .booking-select{background:#fff;padding:16px;border-bottom:1px solid var(--border);display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}
+    .booking-select label{font-size:13px;color:var(--muted)}
+    .booking-select input,.booking-select select{padding:8px;border:1px solid #ddd;border-radius:8px;font-size:14px;width:100%}
+    .booking-select .group{flex:1;min-width:140px}
+    .search-btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;border:none;font-weight:600;cursor:pointer}
+
+    /* rooms */
+    .rooms{margin-top:8px}
+    .room-card{background:#fff;border-bottom:1px solid var(--border);display:flex;gap:12px;padding:12px}
+    .room-card img{width:120px;height:90px;object-fit:cover;border-radius:8px}
+    .room-info{flex:1;display:flex;flex-direction:column;justify-content:space-between}
+    .room-title{font-weight:600;font-size:15px;margin:0 0 4px}
+    .room-desc{font-size:13px;color:var(--muted);margin-bottom:6px}
+    .price{color:var(--accent);font-weight:700;font-size:16px;margin-bottom:6px}
+    .room-bottom{display:flex;justify-content:space-between;align-items:center}
+    .tag{font-size:12px;color:#ff7e47;font-weight:600;background:#fff0e9;padding:2px 8px;border-radius:12px}
+    .book-btn{background:var(--accent);color:#fff;border:none;padding:8px 12px;border-radius:8px;font-weight:600;cursor:pointer;font-size:13px}
+
+    /* sticky bar */
+    .bottom-nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--border);display:flex;justify-content:space-around;padding:8px 0}
+    .bottom-nav a{font-size:12px;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:2px}
+    .bottom-nav a.active{color:var(--accent);font-weight:700}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <button class="icon-btn">←</button>
+      <div class="logo">CAMPING TALK</div>
+      <div style="display:flex;gap:10px">
+        <button class="icon-btn">♡</button>
+        <button class="icon-btn">⤴</button>
+      </div>
+    </header>
+
+    <div class="top-image">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600&auto=format&fit=crop" alt="캠핑장 이미지">
+      <div class="view-count">한 달 동안 158명이 봤어요</div>
+    </div>
+
+    <section class="info">
+      <h1>영월 하우스캠핑장</h1>
+      <div class="address">강원도 영월군 무릉도원면 무릉범홍로 968-23</div>
+      <div class="contact">📞 010-3063-2255</div>
+      <div class="facilities">
+        <div>🚻 공용화장실</div>
+        <div>🚿 공용샤워실</div>
+        <div>🅿 공용주차장</div>
+        <div>🔥 개수대</div>
+        <div>🌳 계곡</div>
+      </div>
+    </section>
+
+    <section class="desc">
+      <h2>캠핑장 소개 & 혜택</h2>
+      <div class="event">★ 가격할인 이벤트 ★</div>
+      <p>전 객실 30% 할인<br>이벤트 기간 : ~9/28일</p>
+      <p>안녕하세요, 강원도 영월군에 위치한 공기 좋고 물 맑은 하우스캠핑장입니다.<br>많은 관심 부탁드립니다. 감사합니다.</p>
+      <div class="more" onclick="toggleMore(this)">더보기 ▾</div>
+    </section>
+
+    <section class="booking-select">
+      <div class="group">
+        <label>체크인</label>
+        <input type="date" id="checkin">
+      </div>
+      <div class="group">
+        <label>체크아웃</label>
+        <input type="date" id="checkout">
+      </div>
+      <div class="group">
+        <label>인원</label>
+        <select id="people">
+          <option>2인</option>
+          <option>3인</option>
+          <option>4인</option>
+        </select>
+      </div>
+      <button class="search-btn">예약 가능 보기</button>
+    </section>
+
+    <section class="rooms">
+      <article class="room-card">
+        <img src="https://images.unsplash.com/photo-1499696010181-8fdc76f1e34e?q=80&w=800&auto=format&fit=crop" alt="방갈로">
+        <div class="room-info">
+          <div>
+            <p class="room-title">방갈로 *텐트없어도 가능</p>
+            <p class="room-desc">최대 4인 / 개별 테라스 / 전기 가능</p>
+          </div>
+          <div class="room-bottom">
+            <span class="price">110,000원~</span>
+            <button class="book-btn">예약하기</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800&auto=format&fit=crop" alt="글램핑">
+        <div class="room-info">
+          <div>
+            <p class="room-title">그늘캠핑*</p>
+            <p class="room-desc">최대 3인 / 바비큐 가능 / 근처 계곡</p>
+          </div>
+          <div class="room-bottom">
+            <span class="price">70,000원~</span>
+            <button class="book-btn">예약하기</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card">
+        <img src="https://images.unsplash.com/photo-1502784444185-7ac4d3d1b6f7?q=80&w=800&auto=format&fit=crop" alt="파쇄석">
+        <div class="room-info">
+          <div>
+            <p class="room-title">계곡 앞 파쇄석*</p>
+            <p class="room-desc">최대 4인 / 바로 계곡 근처 / 전기 가능</p>
+          </div>
+          <div class="room-bottom">
+            <span class="price">50,000원~</span>
+            <button class="book-btn">예약하기</button>
+          </div>
+        </div>
+      </article>
+    </section>
+  </div>
+
+  <nav class="bottom-nav">
+    <a href="#" class="active">🏕 홈</a>
+    <a href="#">📅 예약내역</a>
+    <a href="#">💬 후기</a>
+    <a href="#">👤 마이페이지</a>
+  </nav>
+
+  <script>
+    function toggleMore(el){
+      const pList = el.parentElement.querySelectorAll('p');
+      pList.forEach(p=>p.classList.toggle('expanded'));
+      if(el.textContent.includes('더보기')) el.textContent='접기 ▴'; else el.textContent='더보기 ▾';
+    }
+  </script>
+</body>
+</html>

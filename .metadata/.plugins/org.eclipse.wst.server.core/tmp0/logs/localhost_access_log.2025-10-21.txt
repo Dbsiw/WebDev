@@ -1,0 +1,10 @@
+127.0.0.1 - - [21/Oct/2025:12:13:32 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [21/Oct/2025:12:13:33 +0900] "GET /JSPFrontProject_2/js/basic_6.jsp HTTP/1.1" 200 292
+0:0:0:0:0:0:0:1 - - [21/Oct/2025:12:13:33 +0900] "GET /favicon.ico HTTP/1.1" 404 819
+127.0.0.1 - - [21/Oct/2025:16:25:14 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [21/Oct/2025:16:25:15 +0900] "GET /JSPFrontProject_3/js/array.jsp HTTP/1.1" 200 1262
+0:0:0:0:0:0:0:1 - - [21/Oct/2025:16:25:15 +0900] "GET /JSPFrontProject_3/food/list.do?page=1 HTTP/1.1" 500 1472
+0:0:0:0:0:0:0:1 - - [21/Oct/2025:16:25:26 +0900] "GET /JSPFrontProject_3/js/array.do HTTP/1.1" 500 1472
+127.0.0.1 - - [21/Oct/2025:16:39:39 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [21/Oct/2025:16:39:40 +0900] "GET /JSPFrontProject_3/js/array.jsp HTTP/1.1" 200 1824
+0:0:0:0:0:0:0:1 - - [21/Oct/2025:16:39:40 +0900] "GET /JSPFrontProject_3/food/list.do?page=1 HTTP/1.1" 500 1472

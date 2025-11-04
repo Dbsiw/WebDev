@@ -1,0 +1,63 @@
+<!-- 
+	글자 속성
+	-------
+		***color : 글자 색상
+		***font-size : 글자 크기
+		font-weight : 두께 (normal, bold, 100~900)
+		font-style : 기울임
+		***font-family : 글꼴
+		---------------------
+		***text-align: 정렬 (left , center, right)
+		***text-decoration : underline
+		text-transform : 대소문자 변환
+		letter-spacing : 글자 간격
+		word-spacing : 단어 간격
+		***line-height : 줄간격 (자간)
+		***white-space : 공백 처리 방식 => 자동 줄바꿈(*****)
+		text-shadow : 그림자 효과
+		***font : 단축 속성
+		
+ -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style type="text/css">
+.body {
+	font-family: Arial , sans-serif;
+	margin: 20px;
+}
+.h2 {
+	margin-top: 40px;
+	border-bottom: 2px solid #333;
+	padding-bottom: 5px;
+}
+.exam{
+	margin: 10px 0;
+	padding: 5px;
+	border-left: 4px solid #888;
+}
+</style>
+</head>
+<body>
+	<h1>글자 속성 정리</h1>
+	<h2>1. color : 글자 색상</h2>
+	<p class="exam" style="color:red">빨간 글자</p>
+	<p class="exam" style="color:#0000FF">파란 글자</p>
+	<p class="exam" style="color:rgb(0,255,0)">초록 글자</p>
+	<h2>2. font-size: 글자 크기</h2>
+	<!-- 
+		px / em / %
+		px => 14px
+		2em => px*2 => 28
+		% 	=> 200%
+	 -->
+	 <p class="exam" style="font-size:12px">12px</p>
+	 <p class="exam" style="font-size:20px">20px</p>
+	 <p class="exam" style="font-size:2em">2em</p>
+	 <p class="exam" style="font-size:150%">150%</p>
+	 
+	 <
+</body>
+</html>

@@ -1,0 +1,1134 @@
+[2025-08-07 09:33:14] Executing manual tasks
+[2025-08-07 09:33:14] OpenJDK Runtime Environment 21.0.7+6-LTS
+[2025-08-07 09:33:14] Product self.product.version
+[2025-08-07 09:33:14] Workspace C:\javaDev\javaStudy
+[2025-08-07 09:33:14] Bundle org.eclipse.oomph.setup 1.32.0.v20250521-1019, build=939, branch=e3c6c0bb2f085c104beee4d836bfc74beff72398
+[2025-08-07 09:33:14] Bundle org.eclipse.oomph.setup.core 1.34.0.v20250509-1106, build=939, branch=e3c6c0bb2f085c104beee4d836bfc74beff72398
+[2025-08-07 09:33:14] Bundle org.eclipse.oomph.setup.p2 1.22.0.v20250302-1233, build=939, branch=e3c6c0bb2f085c104beee4d836bfc74beff72398
+[2025-08-07 09:33:14] Performing P2 Director (Eclipse IDE Milestone Updates)
+[2025-08-07 09:33:14] Offline = false
+[2025-08-07 09:33:14] Mirrors = true
+[2025-08-07 09:33:14] Resolving 94 requirements from 9 repositories to C:\javaDev\eclipse
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.jsf.apache.trinidad.tagsupport.feature.feature.group [2.8.0,2.9.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.buildship.feature.group [3.1.0,3.2.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:epp.package.jee [4.36.0,4.37.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jaxb.eclipselink.feature.feature.group [1.4.0,1.5.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.enterprise_ui.feature.feature.group [3.38.0,3.39.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sdk.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jgit.feature.group [7.3.0,7.4.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.results.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.jdt.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.schemaobjecteditor.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.intro.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.oda.designer.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.oda.designer.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.pde.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jpa.eclipselink.feature.feature.group [3.4.0,3.5.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.ingres.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.github.feature.feature.group [6.8.0,6.9.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.wikitext.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.oomph.setup.feature.group [1.36.0,1.37.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm4e.language_pack.feature.feature.group [0.14.0,0.15.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.msft.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.jdt.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqltools.doc.user.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.oracle.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.mysql.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sdk.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm4e.feature.feature.group [0.14.0,0.15.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tips.feature.feature.group [0.4.0,0.5.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wst.xsl.feature.feature.group [1.3.0,1.4.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.pde.feature.group [3.16.0,3.17.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.cxf.feature.feature.group [1.1.0,1.2.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.reviews.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.jenkins.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.justj.epp.feature.group [21.0.0,21.1.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.doc.user.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.jdbc.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jsf.feature.feature.group [3.14.0,3.15.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.webpageeditor.feature.feature.group [2.12.0,2.13.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.eclemma.feature.feature.group [3.1.0,3.2.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wst.server_adapters.feature.feature.group [3.36.0,3.37.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.ibm.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jaxb.feature.feature.group [1.5.0,1.6.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sybase.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jdt.bcoview.feature.feature.group [1.2.0,1.3.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.apache.derby.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.jaxws.feature.feature.group [1.2.0,1.3.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.ide.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.common.doc.user.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.ddl.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.server_adapters.ext.feature.feature.group [3.4.0,3.5.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.egit.feature.group [7.3.0,7.4.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.logback.feature.feature.group [2.7.0,2.8.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jdt.feature.group [3.20.0,3.21.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.hsqldb.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.doc.user.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.feature.feature.group [1.6.0,1.7.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.jaxws.dom.feature.feature.group [1.0.0,1.1.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.jsf.feature.feature.group [1.6.0,1.7.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.common.eclipselink.feature.feature.group [1.3.0,1.4.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wildwebdeveloper.embedder.node.feature.feature.group [1.2.0,1.3.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.data.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm.terminal.feature.feature.group [12.1.0,12.2.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wildwebdeveloper.feature.feature.group [1.3.0,1.4.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.commons.activity.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.oda.designer.core.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.common.feature.feature.group [1.5.0,1.6.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.axis2tools.feature.feature.group [1.2.0,1.3.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.feature.feature.group [2.9.0,2.10.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.pde.feature.feature.group [2.3.0,2.4.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.git.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.modelbase.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.jaxrs.feature.feature.group [1.6.0,1.7.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.parsers.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sqlite.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.postgresql.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.egit.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.common.fproj.enablement.jdt.feature.group [3.37.0,3.38.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wst.common.fproj.feature.group [3.7.0,3.8.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.server_adapters.feature.feature.group [3.38.0,3.39.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.epp.mpc.feature.group [1.12.0,1.13.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sap.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.ddlgen.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.oda.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.oda.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.platform.feature.group [4.36.0,4.37.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.jpa.feature.feature.group [1.6.0,1.7.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jpa.feature.feature.group [3.8.0,3.9.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.sqlbuilder.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.server_ui.feature.feature.group [3.4.0,3.5.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.web_ui.feature.feature.group [3.37.0,3.38.0)
+[2025-08-07 09:33:14] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.lemminx.feature.feature.group [2.6.0,2.7.0)
+[2025-08-07 09:33:14] Repository https://download.eclipse.org/releases/milestone
+[2025-08-07 09:33:14] Repository https://download.eclipse.org/justj/epp/release/latest
+[2025-08-07 09:33:14] Repository https://download.eclipse.org/releases/latest
+[2025-08-07 09:33:14] Repository https://devstyle.codetogether.io
+[2025-08-07 09:33:14] Repository https://download.eclipse.org/releases/2025-06
+[2025-08-07 09:33:14] Repository https://download.eclipse.org/eclipse/updates/4.36
+[2025-08-07 09:33:14] Repository https://download.eclipse.org/webtools/repository/latest
+[2025-08-07 09:33:14] Repository https://download.eclipse.org/technology/m2e/releases/latest
+[2025-08-07 09:33:14] Repository https://download.eclipse.org/technology/epp/packages/latest/
+[2025-08-07 09:33:37] Calculating requirements and dependencies.
+[2025-08-07 09:33:41] Computing prerequisite plan
+[2025-08-07 09:33:51] Fetching compositeArtifacts.jar from https://download.eclipse.org/releases/milestone/ (482B)
+[2025-08-07 09:33:52] Fetching compositeArtifacts.jar from https://download.eclipse.org/releases/2025-09/ (498B)
+[2025-08-07 09:33:55] Fetching compositeArtifacts.xml from https://download.eclipse.org/technology/epp/packages/2025-09/ (442B)
+[2025-08-07 09:33:57] Fetching artifacts.jar from https://download.eclipse.org/technology/epp/packages/2025-09/202507311000/ (13.78kB)
+[2025-08-07 09:33:58] Fetching artifacts.xml.xz from https://download.eclipse.org/releases/2025-09/202508011000/ (1.1MB)
+[2025-08-07 09:33:59] Fetching artifacts.xml.xz from https://download.eclipse.org/releases/2025-09/202508011000/
+[2025-08-07 09:34:04] Fetching compositeArtifacts.jar from https://download.eclipse.org/justj/epp/release/latest/ (463B)
+[2025-08-07 09:34:05] Fetching artifacts.xml.xz from https://download.eclipse.org/justj/epp/release/21.0.0.v20250724-1739/ (1kB)
+[2025-08-07 09:34:08] Fetching compositeArtifacts.xml from https://download.eclipse.org/technology/epp/packages/latest/ (449B)
+[2025-08-07 09:34:09] Fetching artifacts.xml.xz from https://download.eclipse.org/webtools/downloads/drops/R3.37.0/R-3.37.0-20250303081219/repository/ (130.46kB)
+[2025-08-07 09:34:11] Fetching artifacts.xml.xz from https://download.eclipse.org/lsp4j/updates/releases/0.24.0/ (9.8kB)
+[2025-08-07 09:34:13] Fetching artifacts.xml.xz from https://download.eclipse.org/lsp4e/releases/0.27.4/ (5.85kB)
+[2025-08-07 09:34:14] Fetching compositeArtifacts.jar from https://www.codetogether.com/updates/ci/ (447B)
+[2025-08-07 09:34:14] Fetching artifacts.xml.xz from https://edge.codetogether.com/downloads/products/codetogether/updates/ct20250117/ (2.9kB)
+[2025-08-07 09:34:15] Fetching artifacts.xml.xz from https://download.eclipse.org/egit/updates-7.3/ (78.14kB)
+[2025-08-07 09:34:17] Fetching artifacts.xml.xz from https://download.eclipse.org/modeling/emf/emf/builds/release/2.42.0/ (34.9kB)
+[2025-08-07 09:34:18] Fetching artifacts.xml.xz from https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/release/4.36.0/ (454.8kB)
+[2025-08-07 09:34:20] Fetching compositeArtifacts.jar from https://download.eclipse.org/eclipse/updates/4.35/ (438B)
+[2025-08-07 09:34:21] Fetching artifacts.xml.xz from https://download.eclipse.org/eclipse/updates/4.35/R-4.35-202502280140/ (312.91kB)
+[2025-08-07 09:34:23] Fetching artifacts.xml.xz from https://download.eclipse.org/tm4e/releases/0.14.1/ (9.16kB)
+[2025-08-07 09:34:24] Fetching artifacts.xml.xz from https://download.eclipse.org/wildwebdeveloper/releases/1.3.10/ (27.81kB)
+[2025-08-07 09:34:25] Fetching compositeArtifacts.jar from https://download.eclipse.org/justj/jres/21/updates/release/latest/ (438B)
+[2025-08-07 09:34:27] Fetching artifacts.xml.xz from https://download.eclipse.org/justj/jres/21/updates/release/21.0.8/ (9.3kB)
+[2025-08-07 09:34:33] Collecting 126 artifacts from https://download.eclipse.org/releases/milestone
+[2025-08-07 09:34:34] Fetching 202508011000&countryCode=kr&timeZone=9&format=xml from https://www.eclipse.org/downloads/download.php?format=xml&file=/releases/2025-09/
+[2025-08-07 09:34:34] Fetching org.eclipse.mylyn.commons.notifications.core_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (17.42kB)
+[2025-08-07 09:34:34] Fetching org.eclipse.mylyn.versions.ui_4.8.0.v20250625-0934.jar from https://ftp.yz.yamagata-u.ac.jp/pub/eclipse/releases/2025-09/202508011000/plugins/ (16.79kB)
+[2025-08-07 09:34:35] Fetching org.eclipse.equinox.p2.discovery.feature_1.3.900.v20250616-0711.jar from https://mirrors.aliyun.com/eclipse//releases/2025-09/202508011000/features/ (22.16kB)
+[2025-08-07 09:34:35] Fetching org.eclipse.emf.common_2.36.0.v20250629-1403.jar from https://ftp.jaist.ac.jp/pub/eclipse/releases/2025-09/202508011000/features/ (22.25kB)
+[2025-08-07 09:34:35] Fetching junit-platform-suite-commons_1.13.4.jar from https://mirrors.nju.edu.cn/eclipse//releases/2025-09/202508011000/plugins/ (18.22kB)
+[2025-08-07 09:34:35] Fetching org.eclipse.emf.codegen.ecore.ui_2.43.0.v20250611-1559.jar from https://eclipse.mirror.rafal.ca/releases/2025-09/202508011000/features/ (22.26kB)
+[2025-08-07 09:34:36] Fetching junit-platform-runner_1.13.4.jar from https://mirror.library.ucy.ac.cy/eclipse/releases/2025-09/202508011000/plugins/ (16.41kB)
+[2025-08-07 09:34:36] Fetching org.eclipse.emf.codegen.ecore_2.43.0.v20250611-1559.jar from https://mirror.csclub.uwaterloo.ca/eclipse/releases/2025-09/202508011000/features/ (22.31kB)
+[2025-08-07 09:34:36] Fetching org.eclipse.tm.terminal.connector.ssh.feature_12.2.0.202507241300.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/features/ (22.4kB)
+[2025-08-07 09:34:36] Fetching org.eclipse.draw2d_3.25.0.202507261621.jar from https://mirrors.xmission.com/eclipse/releases/2025-09/202508011000/features/ (22.36kB)
+[2025-08-07 09:34:36] Fetching org.eclipse.emf_2.43.0.v20250629-1403.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/features/ (22.41kB)
+[2025-08-07 09:34:37] Fetching org.eclipse.pde_3.16.400.v20250724-1800.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/features/ (22.44kB)
+[2025-08-07 09:34:37] Fetching org.eclipse.tm.terminal.control.feature_12.2.0.202507251115.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/features/ (22.47kB)
+[2025-08-07 09:34:37] Fetching org.eclipse.gef_3.25.0.202507261623.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/features/ (22.52kB)
+[2025-08-07 09:34:37] Fetching org.eclipse.tm.terminal.view.feature_12.2.0.202507251115.jar from https://mirror.umd.edu/eclipse/releases/2025-09/202508011000/features/ (22.38kB)
+[2025-08-07 09:34:37] Fetching org.eclipse.mylyn.commons.identity.feature_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/features/ (22.71kB)
+[2025-08-07 09:34:37] Fetching org.eclipse.mylyn.monitor.feature_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/features/ (22.72kB)
+[2025-08-07 09:34:37] Fetching org.eclipse.mylyn.versions.feature_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/features/ (22.74kB)
+[2025-08-07 09:34:37] Fetching org.eclipse.mylyn.commons.feature_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/features/ (22.75kB)
+[2025-08-07 09:34:37] Fetching org.eclipse.mylyn.commons.notifications.feature_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/features/ (22.79kB)
+[2025-08-07 09:34:37] Fetching org.eclipse.mylyn.commons.repositories.feature_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/features/ (22.81kB)
+[2025-08-07 09:34:37] Fetching org.eclipse.tips.feature_0.4.700.v20250611-0854.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/features/ (22.91kB)
+[2025-08-07 09:34:37] Fetching org.eclipse.mylyn.commons.identity.ui_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (23.05kB)
+[2025-08-07 09:34:37] Fetching org.eclipse.jdt_3.20.300.v20250724-1800.jar from https://download.eclipse.org/releases/2025-09/202508011000/features/ (22.39kB)
+[2025-08-07 09:34:37] Fetching org.commonmark.ext-gfm-tables_0.25.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (23.73kB)
+[2025-08-07 09:34:38] Fetching junit-platform-suite-api_1.13.4.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (25.5kB)
+[2025-08-07 09:34:38] Fetching org.eclipse.pde.junit.runtime_3.8.200.v20250624-0439.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (25.53kB)
+[2025-08-07 09:34:38] Fetching org.eclipse.terminal.view.core_1.0.0.v20250724-1302.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (25.82kB)
+[2025-08-07 09:34:38] Fetching org.eclipse.tm.terminal.connector.local.feature_12.2.0.202507240827.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/features/ (26.16kB)
+[2025-08-07 09:34:38] Fetching org.eclipse.tm.terminal.connector.telnet.feature_12.2.0.202507241539.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/features/ (26.18kB)
+[2025-08-07 09:34:38] Fetching junit-jupiter-migrationsupport_5.13.4.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (27.49kB)
+[2025-08-07 09:34:39] Fetching junit-platform-suite-engine_1.13.4.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (32.18kB)
+[2025-08-07 09:34:39] Fetching org.eclipse.jdt.junit5.runtime_1.1.400.v20250606-0904.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (29.68kB)
+[2025-08-07 09:34:39] Fetching org.eclipse.jdt.annotation_2.4.0.v20250623-0940.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (32.59kB)
+[2025-08-07 09:34:39] Fetching org.eclipse.mylyn.versions.core_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (33.86kB)
+[2025-08-07 09:34:39] Fetching org.eclipse.terminal.connector.local_1.0.0.v20250724-2146.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (34.26kB)
+[2025-08-07 09:34:39] Fetching org.eclipse.mylyn.commons.notifications.feed_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (35.01kB)
+[2025-08-07 09:34:39] Fetching org.eclipse.terminal.connector.process_1.0.0.v20250724-2146.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (35.25kB)
+[2025-08-07 09:34:39] Fetching org.eclipse.mylyn.commons.repositories.http.core_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (39.78kB)
+[2025-08-07 09:34:39] Fetching org.eclipse.mylyn.commons.xmlrpc_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (40.85kB)
+[2025-08-07 09:34:39] Fetching org.eclipse.mylyn.monitor.core_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (43.01kB)
+[2025-08-07 09:34:39] Fetching org.eclipse.equinox.p2.discovery_1.3.700.v20250616-0711.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (41.52kB)
+[2025-08-07 09:34:39] Fetching org.eclipse.jdt_3.19.1000.v20250724-1800.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (46.17kB)
+[2025-08-07 09:34:40] Fetching org.eclipse.mylyn.commons.identity.core_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (48.52kB)
+[2025-08-07 09:34:40] Fetching org.eclipse.mylyn.commons.repositories.core_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (52.08kB)
+[2025-08-07 09:34:40] Fetching org.eclipse.mylyn.monitor.ui_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (52.45kB)
+[2025-08-07 09:34:40] Fetching org.eclipse.terminal.connector.telnet_1.0.0.v20250724-2146.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (53.4kB)
+[2025-08-07 09:34:40] Fetching org.eclipse.terminal.connector.ssh_1.0.0.v20250724-2146.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (58.17kB)
+[2025-08-07 09:34:40] Fetching org.eclipse.search.core_3.16.500.v20250611-1642.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (60.8kB)
+[2025-08-07 09:34:40] Fetching org.eclipse.mylyn.commons.notifications.ui_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (62.66kB)
+[2025-08-07 09:34:40] Fetching org.eclipse.pde_3.13.3200.v20250724-1800.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (71.54kB)
+[2025-08-07 09:34:40] Fetching org.eclipse.cdt.core.native_6.5.0.202506201841.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (71.86kB)
+[2025-08-07 09:34:41] Fetching org.apache.commons.commons-logging_1.3.5.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (72.01kB)
+[2025-08-07 09:34:41] Fetching org.eclipse.jetty.ee8.security_12.0.23.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (74.37kB)
+[2025-08-07 09:34:41] Fetching junit-vintage-engine_5.13.4.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (74.58kB)
+[2025-08-07 09:34:41] Fetching org.eclipse.tips.ui_0.3.600.v20250611-0854.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (82.52kB)
+[2025-08-07 09:34:41] Fetching org.eclipse.mylyn.commons.net_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (85.59kB)
+[2025-08-07 09:34:41] Fetching org.eclipse.mylyn.commons.repositories.ui_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (95kB)
+[2025-08-07 09:34:41] Fetching org.eclipse.mylyn.commons.screenshots_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (95.37kB)
+[2025-08-07 09:34:41] Fetching org.eclipse.pde.genericeditor.extension_1.3.200.v20250715-1119.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (97.05kB)
+[2025-08-07 09:34:41] Fetching org.eclipse.jetty.session_12.0.23.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (114.57kB)
+[2025-08-07 09:34:41] Fetching org.eclipse.mylyn.commons.core_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (127.53kB)
+[2025-08-07 09:34:41] Fetching org.eclipse.jetty.security_12.0.23.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (141.55kB)
+[2025-08-07 09:34:41] Fetching org.eclipse.jdt.ui_3.35.100.v20250724-1709.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (10.83MB)
+[2025-08-07 09:34:41] Fetching bcprov_1.81.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (8.53MB)
+[2025-08-07 09:34:41] Fetching org.eclipse.pde.doc.user_3.17.200.v20250622-1709.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (5.97MB)
+[2025-08-07 09:34:42] Fetching org.eclipse.pde.ui_3.16.200.v20250723-1625.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (5.73MB)
+[2025-08-07 09:34:42] Fetching org.apache.lucene.core_10.2.2.v20250621-0700.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (4.51MB)
+[2025-08-07 09:34:42] Fetching org.eclipse.jdt.core.manipulation_1.23.100.v20250723-0259.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (4.4MB)
+[2025-08-07 09:34:42] Fetching org.eclipse.jdt.core_3.43.0.v20250723-1814.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (4.27MB)
+[2025-08-07 09:34:42] Fetching org.apache.lucene.analysis-smartcn_10.2.2.v20250621-0700.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (3.44MB)
+[2025-08-07 09:34:42] Fetching org.eclipse.jdt.core.compiler.batch_3.42.50.v20250722-2055.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (3.17MB)
+[2025-08-07 09:34:42] Fetching org.eclipse.jdt.debug.ui_3.15.100.v20250707-0555.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (2.02MB)
+[2025-08-07 09:34:43] Fetching org.apache.lucene.analysis-common_10.2.2.v20250621-0700.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (1.75MB)
+[2025-08-07 09:34:43] Fetching org.eclipse.pde.core_3.21.0.v20250723-1648.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (1.52MB)
+[2025-08-07 09:34:43] Fetching org.eclipse.ant.ui_3.10.200.v20250724-0719.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (1.21MB)
+[2025-08-07 09:34:43] Fetching org.eclipse.emf.codegen.ecore_2.43.0.v20250611-1559.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (1.14MB)
+[2025-08-07 09:34:43] Fetching org.eclipse.gef_3.23.0.202507261623.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (1.1MB)
+[2025-08-07 09:34:43] Fetching bcpkix_1.81.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (1.1MB)
+[2025-08-07 09:34:43] Fetching org.eclipse.xsd_2.20.0.v20250611-0816.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (1.01MB)
+[2025-08-07 09:34:43] Fetching org.mortbay.jasper.apache-jsp_9.0.107.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (1MB)
+[2025-08-07 09:34:43] Fetching org.eclipse.jdt.debug_3.23.100.v20250709-0342.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (939.23kB)
+[2025-08-07 09:34:43] Fetching org.eclipse.jdt.junit_3.17.200.v20250616-1826.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (811.69kB)
+[2025-08-07 09:34:43] Fetching org.eclipse.lsp4e_0.18.25.202507141514.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (778.85kB)
+[2025-08-07 09:34:43] Fetching bcpg_1.81.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (711.29kB)
+[2025-08-07 09:34:44] Fetching org.apache.commons.lang3_3.18.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (686.48kB)
+[2025-08-07 09:34:44] Fetching bcutil_1.81.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (689.34kB)
+[2025-08-07 09:34:44] Fetching org.eclipse.jetty.util_12.0.23.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (679.73kB)
+[2025-08-07 09:34:44] Fetching junit-jupiter-params_5.13.4.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (645.33kB)
+[2025-08-07 09:34:44] Fetching org.eclipse.draw2d_3.20.100.202507261621.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (641.79kB)
+[2025-08-07 09:34:44] Fetching org.eclipse.cdt.core.win32.x86_64_12.2.0.202507282159.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (625.57kB)
+[2025-08-07 09:34:44] Fetching org.eclipse.jetty.server_12.0.23.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (617.43kB)
+[2025-08-07 09:34:44] Fetching org.eclipse.jdt.launching_3.23.400.v20250717-1840.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (590.2kB)
+[2025-08-07 09:34:44] Fetching org.apache.lucene.queries_10.2.2.v20250621-0700.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (557.02kB)
+[2025-08-07 09:34:44] Fetching org.apache.commons.commons-io_2.20.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (550.75kB)
+[2025-08-07 09:34:44] Fetching org.jsoup_1.21.1.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (487.38kB)
+[2025-08-07 09:34:44] Fetching org.eclipse.pde.bnd.ui_1.2.300.v20250619-1004.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (459.58kB)
+[2025-08-07 09:34:44] Fetching org.apache.lucene.queryparser_10.2.2.v20250621-0700.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (452.72kB)
+[2025-08-07 09:34:44] Fetching org.eclipse.jetty.ee8.server_12.0.23.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (434.31kB)
+[2025-08-07 09:34:44] Fetching org.eclipse.jetty.http_12.0.23.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (426.35kB)
+[2025-08-07 09:34:44] Fetching org.eclipse.emf.common_2.43.0.v20250629-1403.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (394.22kB)
+[2025-08-07 09:34:44] Fetching org.apache.lucene.sandbox_10.2.2.v20250621-0700.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (373.8kB)
+[2025-08-07 09:34:44] Fetching net.bytebuddy.byte-buddy-agent_1.17.6.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (357.67kB)
+[2025-08-07 09:34:44] Fetching org.apache.lucene.facet_10.2.2.v20250621-0700.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (352.68kB)
+[2025-08-07 09:34:44] Fetching org.eclipse.tips.ide_0.3.600.v20250606-1304.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (347.22kB)
+[2025-08-07 09:34:44] Fetching junit-jupiter-engine_5.13.4.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (333.15kB)
+[2025-08-07 09:34:44] Fetching org.eclipse.jetty.io_12.0.23.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (326.29kB)
+[2025-08-07 09:34:45] Fetching org.eclipse.pde.runtime_3.8.800.v20250629-0856.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (324.82kB)
+[2025-08-07 09:34:45] Fetching org.eclipse.mylyn.commons.ui_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (312.15kB)
+[2025-08-07 09:34:45] Fetching org.eclipse.terminal.view.ui_1.0.0.v20250724-1302.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (299.15kB)
+[2025-08-07 09:34:45] Fetching org.snakeyaml.engine_2.10.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (292.99kB)
+[2025-08-07 09:34:45] Fetching junit-platform-engine_1.13.4.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (262.29kB)
+[2025-08-07 09:34:45] Fetching org.apache.commons.text_1.14.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (253.79kB)
+[2025-08-07 09:34:45] Fetching org.mortbay.jasper.apache-el_9.0.107.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (253.76kB)
+[2025-08-07 09:34:45] Fetching org.eclipse.oomph.util_1.26.0.v20250612-0523.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (243.84kB)
+[2025-08-07 09:34:45] Fetching junit-jupiter-api_5.13.4.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (234.61kB)
+[2025-08-07 09:34:45] Fetching junit-platform-launcher_1.13.4.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (217.87kB)
+[2025-08-07 09:34:45] Fetching org.commonmark_0.25.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (212.23kB)
+[2025-08-07 09:34:45] Fetching org.eclipse.emf.codegen.ecore.ui_2.43.0.v20250611-1559.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (196.71kB)
+[2025-08-07 09:34:45] Fetching org.eclipse.ant.launching_1.4.800.v20250724-0719.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (164.05kB)
+[2025-08-07 09:34:45] Fetching org.eclipse.terminal.control_1.0.0.v20250723-1539.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (196.5kB)
+[2025-08-07 09:34:45] Fetching org.eclipse.mylyn.commons.workbench_4.8.0.v20250625-0934.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (161.67kB)
+[2025-08-07 09:34:45] Fetching junit-platform-commons_1.13.4.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (154.8kB)
+[2025-08-07 09:34:45] Fetching org.eclipse.pde.launching_3.13.500.v20250715-1504.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (154.46kB)
+[2025-08-07 09:34:45] Fetching com.evolvedbinary.thirdparty.org.apache.xmlrpc.xmlrpc-client_5.0.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (149.66kB)
+[2025-08-07 09:34:45] Fetching org.eclipse.jetty.ee8.servlet_12.0.23.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/plugins/ (142.01kB)
+[2025-08-07 09:34:46] Mirrored 116 artifacts from https://mirror.kakao.com/eclipse/releases/2025-09/202508011000/ at 23,026kb/s
+[2025-08-07 09:34:46] Mirrored 1 artifacts from https://ftp.jaist.ac.jp/pub/eclipse/releases/2025-09/202508011000/ at 130kb/s
+[2025-08-07 09:34:46] Mirrored 1 artifacts from https://mirrors.aliyun.com/eclipse//releases/2025-09/202508011000/ at 124kb/s
+[2025-08-07 09:34:46] Mirrored 1 artifacts from https://ftp.yz.yamagata-u.ac.jp/pub/eclipse/releases/2025-09/202508011000/ at 83kb/s
+[2025-08-07 09:34:46] Mirrored 1 artifacts from https://mirrors.nju.edu.cn/eclipse//releases/2025-09/202508011000/ at 35kb/s
+[2025-08-07 09:34:46] Mirrored 1 artifacts from https://mirrors.xmission.com/eclipse/releases/2025-09/202508011000/ at 27kb/s
+[2025-08-07 09:34:46] Mirrored 1 artifacts from https://eclipse.mirror.rafal.ca/releases/2025-09/202508011000/ at 27kb/s
+[2025-08-07 09:34:46] Mirrored 1 artifacts from https://mirror.umd.edu/eclipse/releases/2025-09/202508011000/ at 23kb/s
+[2025-08-07 09:34:46] Mirrored 1 artifacts from https://download.eclipse.org/releases/2025-09/202508011000/ at 21kb/s
+[2025-08-07 09:34:46] Mirrored 1 artifacts from https://mirror.csclub.uwaterloo.ca/eclipse/releases/2025-09/202508011000/ at 17kb/s
+[2025-08-07 09:34:46] Mirrored 1 artifacts from https://mirror.library.ucy.ac.cy/eclipse/releases/2025-09/202508011000/ at 8kb/s
+[2025-08-07 09:34:46] Collected 126 artifacts for https://download.eclipse.org/releases/milestone in 12.763s
+[2025-08-07 09:34:46] Collecting 5 artifacts from https://download.eclipse.org/eclipse/updates/4.36
+[2025-08-07 09:34:46] Fetching org.apache.batik.i18n_1.19.0.v20250506-1400.jar from https://download.eclipse.org/eclipse/updates/4.36/R-4.36-202505281830/plugins/ (21.16kB)
+[2025-08-07 09:34:46] Fetching org.apache.batik.constants_1.19.0.v20250506-1400.jar from https://download.eclipse.org/eclipse/updates/4.36/R-4.36-202505281830/plugins/ (17.92kB)
+[2025-08-07 09:34:47] Fetching org.apache.xmlgraphics_2.11.0.v20250506-1400.jar from https://download.eclipse.org/eclipse/updates/4.36/R-4.36-202505281830/plugins/ (722.23kB)
+[2025-08-07 09:34:47] Fetching org.apache.batik.css_1.19.0.v20250506-1400.jar from https://download.eclipse.org/eclipse/updates/4.36/R-4.36-202505281830/plugins/ (357.59kB)
+[2025-08-07 09:34:48] Fetching org.apache.batik.util_1.19.0.v20250506-1400.jar from https://download.eclipse.org/eclipse/updates/4.36/R-4.36-202505281830/plugins/ (142.52kB)
+[2025-08-07 09:34:48] Mirrored 5 artifacts from https://download.eclipse.org/eclipse/updates/4.36/R-4.36-202505281830/ at 214kb/s
+[2025-08-07 09:34:48] Collected 5 artifacts for https://download.eclipse.org/eclipse/updates/4.36 in 2.053s
+[2025-08-07 09:34:48] Collecting 1 artifacts from https://download.eclipse.org/technology/m2e/releases/latest
+[2025-08-07 09:34:49] Fetching org.eclipse.lemminx.uber-jar_0.31.0.jar from https://download.eclipse.org/technology/m2e/releases/latest/plugins/ (8.36MB)
+[2025-08-07 09:34:50] Fetching org.eclipse.lemminx.uber-jar_0.31.0.jar from https://download.eclipse.org/technology/m2e/releases/latest/plugins/
+[2025-08-07 09:34:51] Mirrored 1 artifacts from https://download.eclipse.org/technology/m2e/releases/latest/ at 3,260kb/s
+[2025-08-07 09:34:51] Collected 1 artifacts for https://download.eclipse.org/technology/m2e/releases/latest in 2.875s
+[2025-08-07 09:34:51] Collecting 6 artifacts from https://download.eclipse.org/wildwebdeveloper/releases/1.3.10
+[2025-08-07 09:34:52] Fetching org.eclipse.wildwebdeveloper.xml.feature_1.3.7.202501161210.jar from https://download.eclipse.org/wildwebdeveloper/releases/1.3.10/features/ (12.79kB)
+[2025-08-07 09:34:52] Fetching org.eclipse.wildwebdeveloper.embedder.node.feature_1.2.1.202501211751.jar from https://download.eclipse.org/wildwebdeveloper/releases/1.3.10/features/ (12.97kB)
+[2025-08-07 09:34:52] Fetching org.eclipse.wildwebdeveloper.feature_1.3.10.202502071606.jar from https://download.eclipse.org/wildwebdeveloper/releases/1.3.10/features/ (12.9kB)
+[2025-08-07 09:34:52] Fetching org.eclipse.wildwebdeveloper.embedder.node.win32.x86_64_1.1.5.202501211751.jar from https://download.eclipse.org/wildwebdeveloper/releases/1.3.10/plugins/ (32.14MB)
+[2025-08-07 09:34:53] Fetching org.eclipse.wildwebdeveloper.embedder.node.win32.x86_64_1.1.5.202501211751.jar from https://download.eclipse.org/wildwebdeveloper/releases/1.3.10/plugins/
+[2025-08-07 09:34:53] Fetching org.eclipse.wildwebdeveloper.xml_1.3.7.202501161210.jar from https://download.eclipse.org/wildwebdeveloper/releases/1.3.10/plugins/ (76.56kB)
+[2025-08-07 09:34:53] Fetching org.eclipse.wildwebdeveloper_1.2.6.202502071606.jar from https://download.eclipse.org/wildwebdeveloper/releases/1.3.10/plugins/ (31.28MB)
+[2025-08-07 09:34:54] Fetching org.eclipse.wildwebdeveloper_1.2.6.202502071606.jar from https://download.eclipse.org/wildwebdeveloper/releases/1.3.10/plugins/
+[2025-08-07 09:35:08] Mirrored 6 artifacts from https://download.eclipse.org/wildwebdeveloper/releases/1.3.10/ at 4,112kb/s
+[2025-08-07 09:35:08] Collected 6 artifacts for https://download.eclipse.org/wildwebdeveloper/releases/1.3.10 in 16.614s
+[2025-08-07 09:35:08] Collecting 1 artifacts from https://www.codetogether.com/updates/ci/
+[2025-08-07 09:35:08] Fetching com.codetogether.hq_2025.1.0.v20250117-1533.jar from https://edge.codetogether.com/downloads/products/codetogether/updates/ct20250117/plugins/ (2.7MB)
+[2025-08-07 09:35:08] Mirrored 1 artifacts from https://edge.codetogether.com/downloads/products/codetogether/updates/ct20250117/ at 31,493kb/s
+[2025-08-07 09:35:08] Collected 1 artifacts for https://www.codetogether.com/updates/ci/ in 0.13s
+[2025-08-07 09:35:08] Collecting 2 artifacts from https://download.eclipse.org/justj/epp/release/latest
+[2025-08-07 09:35:09] Fetching 21.0.0.v20250724-1739&countryCode=kr&timeZone=9&format=xml from https://www.eclipse.org/downloads/download.php?file=/justj/epp/release/
+[2025-08-07 09:35:09] Fetching org.eclipse.justj.epp_21.0.0.v20250724-1739.jar from https://mirror.kakao.com/eclipse/justj/epp/release/21.0.0.v20250724-1739/plugins/ (14.58kB)
+[2025-08-07 09:35:09] Fetching org.eclipse.justj.epp_21.0.0.v20250724-1739.jar from https://ftp.yz.yamagata-u.ac.jp/pub/eclipse/justj/epp/release/21.0.0.v20250724-1739/features/ (22.41kB)
+[2025-08-07 09:35:09] Mirrored 1 artifacts from https://mirror.kakao.com/eclipse/justj/epp/release/21.0.0.v20250724-1739/ at 574kb/s
+[2025-08-07 09:35:09] Mirrored 1 artifacts from https://ftp.yz.yamagata-u.ac.jp/pub/eclipse/justj/epp/release/21.0.0.v20250724-1739/ at 114kb/s
+[2025-08-07 09:35:09] Collected 2 artifacts for https://download.eclipse.org/justj/epp/release/latest in 1.447s
+[2025-08-07 09:35:09] Collecting 1 artifacts from https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/release/4.36.0
+[2025-08-07 09:35:10] Fetching 4.36.0&countryCode=kr&timeZone=9&format=xml from https://www.eclipse.org/downloads/download.php?file=/tools/orbit/simrel/orbit-aggregation/release/ (63B)
+[2025-08-07 09:35:11] Fetching com.google.javascript_0.0.20250407.v20250416-1000.jar from https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/release/4.36.0/plugins/ (14.08MB)
+[2025-08-07 09:35:12] Fetching com.google.javascript_0.0.20250407.v20250416-1000.jar from https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/release/4.36.0/plugins/
+[2025-08-07 09:35:13] Mirrored 1 artifacts from https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/release/4.36.0/ at 4,946kb/s
+[2025-08-07 09:35:13] Collected 1 artifacts for https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/release/4.36.0 in 4.109s
+[2025-08-07 09:35:13] Collecting 2 artifacts from https://download.eclipse.org/justj/jres/21/updates/release/latest
+[2025-08-07 09:35:14] Fetching 21.0.8&countryCode=kr&timeZone=9&format=xml from https://www.eclipse.org/downloads/download.php?file=/justj/jres/21/updates/release/
+[2025-08-07 09:35:14] Fetching org.eclipse.justj.openjdk.hotspot.jre.full_21.0.8.v20250724-1412.jar from https://mirror.kakao.com/eclipse/justj/jres/21/updates/release/21.0.8/plugins/ (21.35kB)
+[2025-08-07 09:35:14] Fetching org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412.jar from https://ftp.yz.yamagata-u.ac.jp/pub/eclipse/justj/jres/21/updates/release/21.0.8/plugins/ (126.99MB)
+[2025-08-07 09:35:15] Fetching org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412.jar from https://ftp.yz.yamagata-u.ac.jp/pub/eclipse/justj/jres/21/updates/release/21.0.8/plugins/
+[2025-08-07 09:35:20] Mirrored 1 artifacts from https://ftp.yz.yamagata-u.ac.jp/pub/eclipse/justj/jres/21/updates/release/21.0.8/ at 35,106kb/s
+[2025-08-07 09:35:20] Mirrored 1 artifacts from https://mirror.kakao.com/eclipse/justj/jres/21/updates/release/21.0.8/ at 840kb/s
+[2025-08-07 09:35:20] Collected 2 artifacts for https://download.eclipse.org/justj/jres/21/updates/release/latest in 6.991s
+[2025-08-07 09:36:06] Installing bcpg [1.81.0]
+[2025-08-07 09:36:06] Installing bcpkix [1.81.0]
+[2025-08-07 09:36:06] Installing bcprov [1.81.0]
+[2025-08-07 09:36:06] Installing bcutil [1.81.0]
+[2025-08-07 09:36:06] Installing com.google.javascript [0.0.20250407.v20250416-1000]
+[2025-08-07 09:36:06] Installing junit-jupiter-api [5.13.4]
+[2025-08-07 09:36:06] Installing junit-jupiter-engine [5.13.4]
+[2025-08-07 09:36:06] Installing junit-jupiter-migrationsupport [5.13.4]
+[2025-08-07 09:36:06] Installing junit-jupiter-params [5.13.4]
+[2025-08-07 09:36:06] Installing junit-platform-commons [1.13.4]
+[2025-08-07 09:36:06] Installing junit-platform-engine [1.13.4]
+[2025-08-07 09:36:06] Installing junit-platform-launcher [1.13.4]
+[2025-08-07 09:36:06] Installing junit-platform-runner [1.13.4]
+[2025-08-07 09:36:06] Installing junit-platform-suite-api [1.13.4]
+[2025-08-07 09:36:06] Installing junit-platform-suite-commons [1.13.4]
+[2025-08-07 09:36:06] Installing junit-platform-suite-engine [1.13.4]
+[2025-08-07 09:36:06] Installing junit-vintage-engine [5.13.4]
+[2025-08-07 09:36:06] Installing net.bytebuddy.byte-buddy-agent [1.17.6]
+[2025-08-07 09:36:06] Installing org.apache.batik.constants [1.19.0.v20250506-1400]
+[2025-08-07 09:36:06] Installing org.apache.batik.css [1.19.0.v20250506-1400]
+[2025-08-07 09:36:06] Installing org.apache.batik.i18n [1.19.0.v20250506-1400]
+[2025-08-07 09:36:06] Installing org.apache.batik.util [1.19.0.v20250506-1400]
+[2025-08-07 09:36:06] Installing org.apache.commons.commons-io [2.20.0]
+[2025-08-07 09:36:06] Installing org.apache.commons.lang3 [3.18.0]
+[2025-08-07 09:36:06] Installing org.apache.commons.text [1.14.0]
+[2025-08-07 09:36:06] Installing org.apache.lucene.analysis-common [10.2.2.v20250621-0700]
+[2025-08-07 09:36:06] Installing org.apache.lucene.analysis-smartcn [10.2.2.v20250621-0700]
+[2025-08-07 09:36:06] Installing org.apache.lucene.core [10.2.2.v20250621-0700]
+[2025-08-07 09:36:06] Installing org.apache.lucene.facet [10.2.2.v20250621-0700]
+[2025-08-07 09:36:06] Installing org.apache.lucene.queries [10.2.2.v20250621-0700]
+[2025-08-07 09:36:06] Installing org.apache.lucene.queryparser [10.2.2.v20250621-0700]
+[2025-08-07 09:36:06] Installing org.apache.lucene.sandbox [10.2.2.v20250621-0700]
+[2025-08-07 09:36:06] Installing org.apache.xmlgraphics [2.11.0.v20250506-1400]
+[2025-08-07 09:36:06] Installing org.commonmark [0.25.0]
+[2025-08-07 09:36:06] Installing org.eclipse.ant.launching [1.4.800.v20250724-0719]
+[2025-08-07 09:36:06] Installing org.eclipse.ant.ui [3.10.200.v20250724-0719]
+[2025-08-07 09:36:06] Installing org.eclipse.cdt.core.native [6.5.0.202506201841]
+[2025-08-07 09:36:06] Installing org.eclipse.cdt.core.win32.x86_64 [12.2.0.202507282159]
+[2025-08-07 09:36:06] Installing org.eclipse.draw2d [3.20.100.202507261621]
+[2025-08-07 09:36:06] Installing org.eclipse.draw2d.feature.group [3.25.0.202507261621]
+[2025-08-07 09:36:06] Installing org.eclipse.emf.codegen.ecore [2.43.0.v20250611-1559]
+[2025-08-07 09:36:06] Installing org.eclipse.emf.codegen.ecore.feature.group [2.43.0.v20250611-1559]
+[2025-08-07 09:36:06] Installing org.eclipse.emf.codegen.ecore.ui [2.43.0.v20250611-1559]
+[2025-08-07 09:36:06] Installing org.eclipse.emf.codegen.ecore.ui.feature.group [2.43.0.v20250611-1559]
+[2025-08-07 09:36:06] Installing org.eclipse.emf.common [2.43.0.v20250629-1403]
+[2025-08-07 09:36:06] Installing org.eclipse.emf.common.feature.group [2.36.0.v20250629-1403]
+[2025-08-07 09:36:06] Installing org.eclipse.emf.feature.group [2.43.0.v20250629-1403]
+[2025-08-07 09:36:06] Installing org.eclipse.equinox.p2.discovery [1.3.700.v20250616-0711]
+[2025-08-07 09:36:06] Installing org.eclipse.equinox.p2.discovery.feature.feature.group [1.3.900.v20250616-0711]
+[2025-08-07 09:36:06] Installing org.eclipse.gef [3.23.0.202507261623]
+[2025-08-07 09:36:06] Installing org.eclipse.gef.feature.group [3.25.0.202507261623]
+[2025-08-07 09:36:06] Installing org.eclipse.jdt [3.19.1000.v20250724-1800]
+[2025-08-07 09:36:06] Installing org.eclipse.jdt.annotation [2.4.0.v20250623-0940]
+[2025-08-07 09:36:06] Installing org.eclipse.jdt.core [3.43.0.v20250723-1814]
+[2025-08-07 09:36:06] Installing org.eclipse.jdt.core.compiler.batch [3.42.50.v20250722-2055]
+[2025-08-07 09:36:06] Installing org.eclipse.jdt.core.manipulation [1.23.100.v20250723-0259]
+[2025-08-07 09:36:06] Installing org.eclipse.jdt.debug [3.23.100.v20250709-0342]
+[2025-08-07 09:36:06] Installing org.eclipse.jdt.debug.ui [3.15.100.v20250707-0555]
+[2025-08-07 09:36:06] Installing org.eclipse.jdt.feature.group [3.20.300.v20250724-1800]
+[2025-08-07 09:36:06] Installing org.eclipse.jdt.junit [3.17.200.v20250616-1826]
+[2025-08-07 09:36:06] Installing org.eclipse.jdt.junit5.runtime [1.1.400.v20250606-0904]
+[2025-08-07 09:36:06] Installing org.eclipse.jdt.launching [3.23.400.v20250717-1840]
+[2025-08-07 09:36:06] Installing org.eclipse.jdt.ui [3.35.100.v20250724-1709]
+[2025-08-07 09:36:06] Installing org.eclipse.jetty.ee8.security [12.0.23]
+[2025-08-07 09:36:06] Installing org.eclipse.jetty.ee8.server [12.0.23]
+[2025-08-07 09:36:06] Installing org.eclipse.jetty.ee8.servlet [12.0.23]
+[2025-08-07 09:36:06] Installing org.eclipse.jetty.http [12.0.23]
+[2025-08-07 09:36:06] Installing org.eclipse.jetty.io [12.0.23]
+[2025-08-07 09:36:06] Installing org.eclipse.jetty.security [12.0.23]
+[2025-08-07 09:36:06] Installing org.eclipse.jetty.server [12.0.23]
+[2025-08-07 09:36:06] Installing org.eclipse.jetty.session [12.0.23]
+[2025-08-07 09:36:06] Installing org.eclipse.jetty.util [12.0.23]
+[2025-08-07 09:36:06] Installing org.eclipse.justj.epp [21.0.0.v20250724-1739]
+[2025-08-07 09:36:06] Installing org.eclipse.justj.epp.feature.group [21.0.0.v20250724-1739]
+[2025-08-07 09:36:06] Installing org.eclipse.justj.openjdk.hotspot.jre.full [21.0.8.v20250724-1412]
+[2025-08-07 09:36:06] Installing org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64 [21.0.8.v20250724-1412]
+[2025-08-07 09:36:06] Installing org.eclipse.lsp4e [0.18.25.202507141514]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.core [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.feature.feature.group [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.identity.core [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.identity.ui [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.net [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.notifications.core [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.notifications.feature.feature.group [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.notifications.feed [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.notifications.ui [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.repositories.core [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.repositories.feature.feature.group [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.repositories.http.core [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.repositories.ui [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.screenshots [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.ui [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.workbench [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.commons.xmlrpc [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.monitor.core [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.monitor.feature.feature.group [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.monitor.ui [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.versions.core [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.versions.feature.feature.group [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.mylyn.versions.ui [4.8.0.v20250625-0934]
+[2025-08-07 09:36:06] Installing org.eclipse.oomph.util [1.26.0.v20250612-0523]
+[2025-08-07 09:36:06] Installing org.eclipse.pde [3.13.3200.v20250724-1800]
+[2025-08-07 09:36:06] Installing org.eclipse.pde.bnd.ui [1.2.300.v20250619-1004]
+[2025-08-07 09:36:06] Installing org.eclipse.pde.core [3.21.0.v20250723-1648]
+[2025-08-07 09:36:06] Installing org.eclipse.pde.doc.user [3.17.200.v20250622-1709]
+[2025-08-07 09:36:06] Installing org.eclipse.pde.feature.group [3.16.400.v20250724-1800]
+[2025-08-07 09:36:06] Installing org.eclipse.pde.genericeditor.extension [1.3.200.v20250715-1119]
+[2025-08-07 09:36:06] Installing org.eclipse.pde.junit.runtime [3.8.200.v20250624-0439]
+[2025-08-07 09:36:06] Installing org.eclipse.pde.launching [3.13.500.v20250715-1504]
+[2025-08-07 09:36:06] Installing org.eclipse.pde.runtime [3.8.800.v20250629-0856]
+[2025-08-07 09:36:06] Installing org.eclipse.pde.ui [3.16.200.v20250723-1625]
+[2025-08-07 09:36:06] Installing org.eclipse.search.core [3.16.500.v20250611-1642]
+[2025-08-07 09:36:06] Installing org.eclipse.tips.feature.feature.group [0.4.700.v20250611-0854]
+[2025-08-07 09:36:06] Installing org.eclipse.tips.ide [0.3.600.v20250606-1304]
+[2025-08-07 09:36:06] Installing org.eclipse.tips.ui [0.3.600.v20250611-0854]
+[2025-08-07 09:36:06] Installing org.eclipse.tm.terminal.connector.local.feature.feature.group [12.2.0.202507240827]
+[2025-08-07 09:36:06] Installing org.eclipse.tm.terminal.connector.ssh.feature.feature.group [12.2.0.202507241300]
+[2025-08-07 09:36:06] Installing org.eclipse.tm.terminal.connector.telnet.feature.feature.group [12.2.0.202507241539]
+[2025-08-07 09:36:06] Installing org.eclipse.tm.terminal.control.feature.feature.group [12.2.0.202507251115]
+[2025-08-07 09:36:06] Installing org.eclipse.tm.terminal.view.feature.feature.group [12.2.0.202507251115]
+[2025-08-07 09:36:06] Installing org.eclipse.wildwebdeveloper [1.2.6.202502071606]
+[2025-08-07 09:36:06] Installing org.eclipse.wildwebdeveloper.embedder.node.feature.feature.group [1.2.1.202501211751]
+[2025-08-07 09:36:06] Installing org.eclipse.wildwebdeveloper.embedder.node.win32.x86_64 [1.1.5.202501211751]
+[2025-08-07 09:36:06] Installing org.eclipse.wildwebdeveloper.feature.feature.group [1.3.10.202502071606]
+[2025-08-07 09:36:06] Installing org.eclipse.wildwebdeveloper.xml [1.3.7.202501161210]
+[2025-08-07 09:36:06] Installing org.eclipse.wildwebdeveloper.xml.feature.feature.group [1.3.7.202501161210]
+[2025-08-07 09:36:06] Installing org.eclipse.xsd [2.20.0.v20250611-0816]
+[2025-08-07 09:36:06] Installing org.jsoup [1.21.1]
+[2025-08-07 09:36:06] Installing org.mortbay.jasper.apache-el [9.0.107]
+[2025-08-07 09:36:06] Installing org.mortbay.jasper.apache-jsp [9.0.107]
+[2025-08-07 09:36:06] Installing org.snakeyaml.engine [2.10.0]
+[2025-08-07 09:36:06] Installing com.codetogether.hq [2025.1.0.v20250117-1533]
+[2025-08-07 09:36:06] Installing com.evolvedbinary.thirdparty.org.apache.xmlrpc.xmlrpc-client [5.0.0]
+[2025-08-07 09:36:07] Installing org.apache.commons.commons-logging [1.3.5]
+[2025-08-07 09:36:07] Installing org.commonmark.ext-gfm-tables [0.25.0]
+[2025-08-07 09:36:07] Installing org.eclipse.draw2d.feature.jar [3.25.0.202507261621]
+[2025-08-07 09:36:07] Installing org.eclipse.emf.codegen.ecore.feature.jar [2.43.0.v20250611-1559]
+[2025-08-07 09:36:07] Installing org.eclipse.emf.codegen.ecore.ui.feature.jar [2.43.0.v20250611-1559]
+[2025-08-07 09:36:07] Installing org.eclipse.emf.common.feature.jar [2.36.0.v20250629-1403]
+[2025-08-07 09:36:07] Installing org.eclipse.emf.feature.jar [2.43.0.v20250629-1403]
+[2025-08-07 09:36:07] Installing org.eclipse.equinox.p2.discovery.feature.feature.jar [1.3.900.v20250616-0711]
+[2025-08-07 09:36:07] Installing org.eclipse.gef.feature.jar [3.25.0.202507261623]
+[2025-08-07 09:36:07] Installing org.eclipse.jdt.feature.jar [3.20.300.v20250724-1800]
+[2025-08-07 09:36:07] Installing org.eclipse.justj.epp.feature.jar [21.0.0.v20250724-1739]
+[2025-08-07 09:36:07] Installing org.eclipse.lemminx.uber-jar [0.31.0]
+[2025-08-07 09:36:07] Installing org.eclipse.mylyn.commons.feature.feature.jar [4.8.0.v20250625-0934]
+[2025-08-07 09:36:07] Installing org.eclipse.mylyn.commons.identity.feature.feature.group [4.8.0.v20250625-0934]
+[2025-08-07 09:36:07] Installing org.eclipse.mylyn.commons.identity.feature.feature.jar [4.8.0.v20250625-0934]
+[2025-08-07 09:36:07] Installing org.eclipse.mylyn.commons.notifications.feature.feature.jar [4.8.0.v20250625-0934]
+[2025-08-07 09:36:07] Installing org.eclipse.mylyn.commons.repositories.feature.feature.jar [4.8.0.v20250625-0934]
+[2025-08-07 09:36:07] Installing org.eclipse.mylyn.monitor.feature.feature.jar [4.8.0.v20250625-0934]
+[2025-08-07 09:36:07] Installing org.eclipse.mylyn.versions.feature.feature.jar [4.8.0.v20250625-0934]
+[2025-08-07 09:36:07] Installing org.eclipse.pde.feature.jar [3.16.400.v20250724-1800]
+[2025-08-07 09:36:07] Installing org.eclipse.terminal.connector.local [1.0.0.v20250724-2146]
+[2025-08-07 09:36:07] Installing org.eclipse.terminal.connector.process [1.0.0.v20250724-2146]
+[2025-08-07 09:36:07] Installing org.eclipse.terminal.connector.ssh [1.0.0.v20250724-2146]
+[2025-08-07 09:36:07] Installing org.eclipse.terminal.connector.telnet [1.0.0.v20250724-2146]
+[2025-08-07 09:36:07] Installing org.eclipse.terminal.control [1.0.0.v20250723-1539]
+[2025-08-07 09:36:07] Installing org.eclipse.terminal.view.core [1.0.0.v20250724-1302]
+[2025-08-07 09:36:07] Installing org.eclipse.terminal.view.ui [1.0.0.v20250724-1302]
+[2025-08-07 09:36:07] Installing org.eclipse.tips.feature.feature.jar [0.4.700.v20250611-0854]
+[2025-08-07 09:36:07] Installing org.eclipse.tm.terminal.connector.local.feature.feature.jar [12.2.0.202507240827]
+[2025-08-07 09:36:07] Installing org.eclipse.tm.terminal.connector.ssh.feature.feature.jar [12.2.0.202507241300]
+[2025-08-07 09:36:07] Installing org.eclipse.tm.terminal.connector.telnet.feature.feature.jar [12.2.0.202507241539]
+[2025-08-07 09:36:07] Installing org.eclipse.tm.terminal.control.feature.feature.jar [12.2.0.202507251115]
+[2025-08-07 09:36:07] Installing org.eclipse.tm.terminal.view.feature.feature.jar [12.2.0.202507251115]
+[2025-08-07 09:36:07] Installing org.eclipse.wildwebdeveloper.embedder.node.feature.feature.jar [1.2.1.202501211751]
+[2025-08-07 09:36:07] Installing org.eclipse.wildwebdeveloper.feature.feature.jar [1.3.10.202502071606]
+[2025-08-07 09:36:07] Installing org.eclipse.wildwebdeveloper.xml.feature.feature.jar [1.3.7.202501161210]
+[2025-08-07 09:36:07] Preparing to commit the provisioning operation.
+[2025-08-07 09:36:07] Committing the provisioning operation.
+[2025-08-07 09:36:09] 
+[2025-08-07 09:38:46] Executing manual tasks
+[2025-08-07 09:38:46] OpenJDK Runtime Environment 21.0.8+9-LTS
+[2025-08-07 09:38:46] Product self.product.version
+[2025-08-07 09:38:46] Workspace C:\javaDev\javaStudy
+[2025-08-07 09:38:46] Bundle org.eclipse.oomph.setup 1.32.0.v20250521-1019, build=939, branch=e3c6c0bb2f085c104beee4d836bfc74beff72398
+[2025-08-07 09:38:46] Bundle org.eclipse.oomph.setup.core 1.34.0.v20250509-1106, build=939, branch=e3c6c0bb2f085c104beee4d836bfc74beff72398
+[2025-08-07 09:38:46] Bundle org.eclipse.oomph.setup.p2 1.22.0.v20250302-1233, build=939, branch=e3c6c0bb2f085c104beee4d836bfc74beff72398
+[2025-08-07 09:38:46] Performing P2 Director (Eclipse IDE Milestone Updates)
+[2025-08-07 09:38:46] Offline = false
+[2025-08-07 09:38:46] Mirrors = true
+[2025-08-07 09:38:46] Resolving 94 requirements from 9 repositories to C:\javaDev\eclipse
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.jsf.apache.trinidad.tagsupport.feature.feature.group [2.8.0,2.9.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.buildship.feature.group [3.1.0,3.2.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:epp.package.jee [4.36.0,4.37.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jaxb.eclipselink.feature.feature.group [1.4.0,1.5.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.enterprise_ui.feature.feature.group [3.38.0,3.39.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sdk.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jgit.feature.group [7.3.0,7.4.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.results.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.jdt.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.schemaobjecteditor.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.intro.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.oda.designer.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.oda.designer.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.pde.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jpa.eclipselink.feature.feature.group [3.4.0,3.5.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.ingres.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.github.feature.feature.group [6.8.0,6.9.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.wikitext.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.oomph.setup.feature.group [1.36.0,1.37.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm4e.language_pack.feature.feature.group [0.14.0,0.15.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.msft.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.jdt.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqltools.doc.user.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.oracle.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.mysql.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sdk.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm4e.feature.feature.group [0.14.0,0.15.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tips.feature.feature.group [0.4.0,0.5.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wst.xsl.feature.feature.group [1.3.0,1.4.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.pde.feature.group [3.16.0,3.17.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.cxf.feature.feature.group [1.1.0,1.2.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.reviews.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.jenkins.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.justj.epp.feature.group [21.0.0,21.1.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.doc.user.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.jdbc.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jsf.feature.feature.group [3.14.0,3.15.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.webpageeditor.feature.feature.group [2.12.0,2.13.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.eclemma.feature.feature.group [3.1.0,3.2.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wst.server_adapters.feature.feature.group [3.36.0,3.37.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.ibm.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jaxb.feature.feature.group [1.5.0,1.6.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sybase.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jdt.bcoview.feature.feature.group [1.2.0,1.3.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.apache.derby.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.jaxws.feature.feature.group [1.2.0,1.3.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.ide.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.common.doc.user.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.ddl.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.server_adapters.ext.feature.feature.group [3.4.0,3.5.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.egit.feature.group [7.3.0,7.4.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.logback.feature.feature.group [2.7.0,2.8.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jdt.feature.group [3.20.0,3.21.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.hsqldb.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.doc.user.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.feature.feature.group [1.6.0,1.7.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.jaxws.dom.feature.feature.group [1.0.0,1.1.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.jsf.feature.feature.group [1.6.0,1.7.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.common.eclipselink.feature.feature.group [1.3.0,1.4.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wildwebdeveloper.embedder.node.feature.feature.group [1.2.0,1.3.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.data.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm.terminal.feature.feature.group [12.1.0,12.2.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wildwebdeveloper.feature.feature.group [1.3.0,1.4.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.commons.activity.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.oda.designer.core.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.common.feature.feature.group [1.5.0,1.6.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.axis2tools.feature.feature.group [1.2.0,1.3.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.feature.feature.group [2.9.0,2.10.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.pde.feature.feature.group [2.3.0,2.4.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.git.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.modelbase.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.jaxrs.feature.feature.group [1.6.0,1.7.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.parsers.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sqlite.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.postgresql.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.egit.feature.feature.group [4.7.0,4.8.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.common.fproj.enablement.jdt.feature.group [3.37.0,3.38.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wst.common.fproj.feature.group [3.7.0,3.8.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.server_adapters.feature.feature.group [3.38.0,3.39.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.epp.mpc.feature.group [1.12.0,1.13.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sap.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.ddlgen.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.oda.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.oda.feature.feature.group [1.15.0,1.16.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.platform.feature.group [4.36.0,4.37.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.jpa.feature.feature.group [1.6.0,1.7.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jpa.feature.feature.group [3.8.0,3.9.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.sqlbuilder.feature.feature.group [1.16.0,1.17.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.server_ui.feature.feature.group [3.4.0,3.5.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.web_ui.feature.feature.group [3.37.0,3.38.0)
+[2025-08-07 09:38:46] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.lemminx.feature.feature.group [2.6.0,2.7.0)
+[2025-08-07 09:38:46] Repository https://download.eclipse.org/releases/milestone
+[2025-08-07 09:38:46] Repository https://download.eclipse.org/justj/epp/release/latest
+[2025-08-07 09:38:46] Repository https://download.eclipse.org/releases/latest
+[2025-08-07 09:38:46] Repository https://devstyle.codetogether.io
+[2025-08-07 09:38:46] Repository https://download.eclipse.org/releases/2025-06
+[2025-08-07 09:38:46] Repository https://download.eclipse.org/eclipse/updates/4.36
+[2025-08-07 09:38:46] Repository https://download.eclipse.org/webtools/repository/latest
+[2025-08-07 09:38:46] Repository https://download.eclipse.org/technology/m2e/releases/latest
+[2025-08-07 09:38:46] Repository https://download.eclipse.org/technology/epp/packages/latest/
+[2025-08-07 09:38:59] Calculating requirements and dependencies.
+[2025-08-07 09:39:01] Computing prerequisite plan
+[2025-08-07 09:39:23] Installing org.commonmark-gfm-tables [0.24.0.v20241021-1700]
+[2025-08-07 09:39:23] Preparing to commit the provisioning operation.
+[2025-08-07 09:39:24] Committing the provisioning operation.
+[2025-08-07 09:39:26] 
+[2025-09-11 09:46:33] Executing manual tasks
+[2025-09-11 09:46:33] OpenJDK Runtime Environment 21.0.8+9-LTS
+[2025-09-11 09:46:33] Product self.product.version
+[2025-09-11 09:46:33] Workspace C:\javaDev\javaStudy
+[2025-09-11 09:46:33] Bundle org.eclipse.oomph.setup 1.32.0.v20250612-1417, build=1015, branch=1bced3d426a610dcf456fc56e0f2c5d7b03be650
+[2025-09-11 09:46:33] Bundle org.eclipse.oomph.setup.core 1.34.0.v20250509-1106, build=1015, branch=1bced3d426a610dcf456fc56e0f2c5d7b03be650
+[2025-09-11 09:46:33] Bundle org.eclipse.oomph.setup.p2 1.22.0.v20250302-1233, build=1015, branch=1bced3d426a610dcf456fc56e0f2c5d7b03be650
+[2025-09-11 09:46:33] Performing P2 Director (Eclipse IDE Release Updates)
+[2025-09-11 09:46:33] Offline = false
+[2025-09-11 09:46:33] Mirrors = true
+[2025-09-11 09:46:33] Resolving 94 requirements from 7 repositories to C:\javaDev\eclipse
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.jsf.apache.trinidad.tagsupport.feature.feature.group [2.8.0,2.9.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.buildship.feature.group [3.1.0,3.2.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:epp.package.jee [4.36.0,4.37.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jaxb.eclipselink.feature.feature.group [1.4.0,1.5.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.enterprise_ui.feature.feature.group [3.38.0,3.39.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sdk.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jgit.feature.group [7.3.0,7.4.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.results.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.jdt.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.schemaobjecteditor.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.intro.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.oda.designer.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.oda.designer.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.pde.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jpa.eclipselink.feature.feature.group [3.4.0,3.5.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.ingres.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.github.feature.feature.group [6.8.0,6.9.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.wikitext.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.oomph.setup.feature.group [1.36.0,1.37.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm4e.language_pack.feature.feature.group [0.14.0,0.15.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.msft.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.jdt.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqltools.doc.user.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.oracle.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.mysql.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sdk.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm4e.feature.feature.group [0.14.0,0.15.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tips.feature.feature.group [0.4.0,0.5.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wst.xsl.feature.feature.group [1.3.0,1.4.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.pde.feature.group [3.16.0,3.17.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.cxf.feature.feature.group [1.1.0,1.2.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.reviews.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.jenkins.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.justj.epp.feature.group [21.0.0,21.1.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.doc.user.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.jdbc.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jsf.feature.feature.group [3.14.0,3.15.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.webpageeditor.feature.feature.group [2.12.0,2.13.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.eclemma.feature.feature.group [3.1.0,3.2.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wst.server_adapters.feature.feature.group [3.36.0,3.37.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.ibm.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jaxb.feature.feature.group [1.5.0,1.6.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sybase.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jdt.bcoview.feature.feature.group [1.2.0,1.3.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.apache.derby.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.jaxws.feature.feature.group [1.2.0,1.3.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.ide.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.common.doc.user.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.ddl.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.server_adapters.ext.feature.feature.group [3.4.0,3.5.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.egit.feature.group [7.3.0,7.4.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.logback.feature.feature.group [2.7.0,2.8.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jdt.feature.group [3.20.0,3.21.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.hsqldb.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.doc.user.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.feature.feature.group [1.6.0,1.7.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.jaxws.dom.feature.feature.group [1.0.0,1.1.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.jsf.feature.feature.group [1.6.0,1.7.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.common.eclipselink.feature.feature.group [1.3.0,1.4.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wildwebdeveloper.embedder.node.feature.feature.group [1.2.0,1.3.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.data.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm.terminal.feature.feature.group [12.1.0,12.2.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wildwebdeveloper.feature.feature.group [1.3.0,1.4.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.commons.activity.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.oda.designer.core.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.common.feature.feature.group [1.5.0,1.6.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.axis2tools.feature.feature.group [1.2.0,1.3.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.feature.feature.group [2.9.0,2.10.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.pde.feature.feature.group [2.3.0,2.4.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.git.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.modelbase.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.jaxrs.feature.feature.group [1.6.0,1.7.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.parsers.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sqlite.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.postgresql.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.egit.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.common.fproj.enablement.jdt.feature.group [3.37.0,3.38.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wst.common.fproj.feature.group [3.7.0,3.8.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.server_adapters.feature.feature.group [3.38.0,3.39.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.epp.mpc.feature.group [1.12.0,1.13.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sap.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.ddlgen.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.oda.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.oda.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.platform.feature.group [4.36.0,4.37.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.jpa.feature.feature.group [1.6.0,1.7.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jpa.feature.feature.group [3.8.0,3.9.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.sqlbuilder.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.server_ui.feature.feature.group [3.4.0,3.5.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.web_ui.feature.feature.group [3.37.0,3.38.0)
+[2025-09-11 09:46:33] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.lemminx.feature.feature.group [2.6.0,2.7.0)
+[2025-09-11 09:46:33] Repository https://download.eclipse.org/releases/latest
+[2025-09-11 09:46:33] Repository https://download.eclipse.org/justj/epp/release/latest
+[2025-09-11 09:46:33] Repository https://download.eclipse.org/eclipse/updates/4.37
+[2025-09-11 09:46:33] Repository https://download.eclipse.org/webtools/repository/latest
+[2025-09-11 09:46:33] Repository https://download.eclipse.org/technology/m2e/releases/latest
+[2025-09-11 09:46:33] Repository https://download.eclipse.org/releases/2025-09
+[2025-09-11 09:46:33] Repository https://download.eclipse.org/technology/epp/packages/latest/
+[2025-09-11 09:46:45] Fetching p2.index from https://download.eclipse.org/lsp4e/releases/0.27.6/ (172B)
+[2025-09-11 09:46:46] Fetching content.xml.xz from https://download.eclipse.org/lsp4e/releases/0.27.6/ (7.23kB)
+[2025-09-11 09:46:49] Fetching p2.index from https://download.eclipse.org/webtools/downloads/drops/R3.38.0/S-3.38RC1-20250601070120/repository/ (172B)
+[2025-09-11 09:46:50] Fetching content.xml.xz from https://download.eclipse.org/webtools/downloads/drops/R3.38.0/S-3.38RC1-20250601070120/repository/ (108.82kB)
+[2025-09-11 09:46:54] Fetching p2.index from https://download.eclipse.org/tm4e/releases/0.15.0/ (172B)
+[2025-09-11 09:46:55] Fetching content.xml.xz from https://download.eclipse.org/tm4e/releases/0.15.0/ (10.76kB)
+[2025-09-11 09:46:55] Calculating requirements and dependencies.
+[2025-09-11 09:46:58] Computing prerequisite plan
+[2025-09-11 09:47:40] Fetching compositeArtifacts.jar from https://download.eclipse.org/eclipse/updates/4.37/ (435B)
+[2025-09-11 09:47:41] Fetching artifacts.xml.xz from https://download.eclipse.org/eclipse/updates/4.37/R-4.37-202509050730/ (284.78kB)
+[2025-09-11 09:47:43] Fetching compositeArtifacts.jar from https://download.eclipse.org/releases/latest/ (478B)
+[2025-09-11 09:47:44] Fetching compositeArtifacts.jar from https://download.eclipse.org/releases/2025-09/ (496B)
+[2025-09-11 09:47:46] Fetching compositeArtifacts.xml from https://download.eclipse.org/technology/epp/packages/2025-09/ (442B)
+[2025-09-11 09:47:47] Fetching artifacts.jar from https://download.eclipse.org/technology/epp/packages/2025-09/202509051000/ (13.81kB)
+[2025-09-11 09:47:49] Fetching artifacts.xml.xz from https://download.eclipse.org/releases/2025-09/202509101001/ (1.06MB)
+[2025-09-11 09:47:50] Fetching artifacts.xml.xz from https://download.eclipse.org/releases/2025-09/202509101001/
+[2025-09-11 09:47:51] Fetching artifacts.xml.xz from https://download.eclipse.org/technology/m2e/releases/latest/ (77.11kB)
+[2025-09-11 09:47:54] Fetching compositeArtifacts.xml from https://download.eclipse.org/webtools/repository/latest/
+[2025-09-11 09:47:55] Fetching artifacts.xml.xz from https://download.eclipse.org/webtools/downloads/drops/R3.39.0/R-3.39.0-20250902093744/repository/ (151.4kB)
+[2025-09-11 09:47:57] Fetching artifacts.xml.xz from https://download.eclipse.org/webtools/downloads/drops/R3.39.0/R-3.39.0-20250902093744/repositoryunittests/ (35.93kB)
+[2025-09-11 09:47:58] Fetching compositeArtifacts.jar from https://download.eclipse.org/justj/epp/release/latest/ (464B)
+[2025-09-11 09:48:00] Fetching compositeArtifacts.xml from https://download.eclipse.org/technology/epp/packages/latest/ (449B)
+[2025-09-11 09:48:02] Fetching artifacts.xml.xz from https://download.eclipse.org/webtools/downloads/drops/R3.38.0/S-3.38RC1-20250601070120/repository/ (130.83kB)
+[2025-09-11 09:48:05] Fetching artifacts.xml.xz from https://download.eclipse.org/lsp4e/releases/0.27.6/ (8.32kB)
+[2025-09-11 09:48:08] Fetching artifacts.xml.xz from https://download.eclipse.org/eclipse/updates/4.36/R-4.36-202505281830/ (314.4kB)
+[2025-09-11 09:48:09] Fetching artifacts.xml.xz from https://download.eclipse.org/tm4e/releases/0.15.0/ (7.84kB)
+[2025-09-11 09:48:11] Collecting 109 artifacts from https://download.eclipse.org/releases/2025-09
+[2025-09-11 09:48:12] Fetching 202509101001&countryCode=kr&timeZone=9&format=xml from https://www.eclipse.org/downloads/download.php?format=xml&file=/releases/2025-09/
+[2025-09-11 09:48:12] Fetching org.eclipse.m2e.pde.feature_2.3.500.20250727-0612.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (13.21kB)
+[2025-09-11 09:48:12] Fetching org.eclipse.m2e.feature_2.9.1.20250811-2022.jar from https://mirrors.aliyun.com/eclipse//releases/2025-09/202509101001/features/ (13.69kB)
+[2025-09-11 09:48:12] Fetching org.eclipse.m2e.lemminx.feature_2.6.101.20250727-0612.jar from https://ftp.yz.yamagata-u.ac.jp/pub/eclipse/releases/2025-09/202509101001/features/ (13.15kB)
+[2025-09-11 09:48:13] Fetching org.eclipse.mylyn.versions.ui_4.8.0.v20250821-0548.jar from https://mirrors.nju.edu.cn/eclipse//releases/2025-09/202509101001/plugins/ (16.79kB)
+[2025-09-11 09:48:13] Fetching org.eclipse.mylyn.commons.notifications.core_4.8.0.v20250809-1602.jar from https://mirror.csclub.uwaterloo.ca/eclipse/releases/2025-09/202509101001/plugins/ (17.42kB)
+[2025-09-11 09:48:14] Fetching org.eclipse.emf.codegen_2.28.0.v20250825-1255.jar from https://mirror.cs.odu.edu/eclipse/releases/2025-09/202509101001/features/ (22.26kB)
+[2025-09-11 09:48:14] Fetching org.eclipse.emf.ecore_2.41.0.v20250803-1633.jar from https://eclipse.mirror.rafal.ca/releases/2025-09/202509101001/features/ (22.3kB)
+[2025-09-11 09:48:14] Fetching org.eclipse.draw2d_3.25.0.202508011427.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (22.36kB)
+[2025-09-11 09:48:14] Fetching org.eclipse.jdt_3.20.300.v20250905-1111.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (22.38kB)
+[2025-09-11 09:48:14] Fetching org.eclipse.emf_2.43.0.v20250825-1255.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (22.41kB)
+[2025-09-11 09:48:14] Fetching org.eclipse.m2e.profiles.core_2.2.101.20250727-0612.jar from https://mirrors.xmission.com/eclipse/releases/2025-09/202509101001/plugins/ (15.7kB)
+[2025-09-11 09:48:14] Fetching org.eclipse.pde_3.16.400.v20250905-0730.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (22.44kB)
+[2025-09-11 09:48:14] Fetching org.eclipse.gef_3.25.0.202508011427.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (22.52kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.mylyn.monitor.feature_4.8.0.v20250814-1811.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (22.72kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.emf.codegen.ecore_2.43.0.v20250810-1438.jar from https://download.eclipse.org/releases/2025-09/202509101001/features/ (22.3kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.mylyn.versions.feature_4.8.0.v20250821-0548.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (22.74kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.mylyn.commons.identity.feature_4.8.0.v20250809-1505.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (22.73kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.mylyn.commons.feature_4.8.0.v20250813-0645.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (22.77kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.mylyn.commons.notifications.feature_4.8.0.v20250813-0648.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (22.79kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.mylyn.commons.repositories.feature_4.8.0.v20250826-1201.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (22.84kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.m2e.pde.connector_2.2.101.20250727-0612.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (29.55kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.mylyn.commons.identity.ui_4.8.0.v20250809-1505.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (23.05kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.mylyn.versions.core_4.8.0.v20250821-0544.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (33.86kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.jpt.jpa.feature_3.8.100.v202508311604.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (34.07kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.jst.web_userdoc.feature_3.39.0.v202508180347.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (34.77kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.jst.enterprise_core.feature_3.39.0.v202508301800.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (34.78kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.jst.enterprise_userdoc.feature_3.39.0.v202508301800.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (34.79kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.jst.web_core.feature_3.39.0.v202508180347.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (34.93kB)
+[2025-09-11 09:48:15] Fetching org.eclipse.wst.common_ui.feature_3.39.0.v202508180233.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (34.93kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.wst.common_core.feature_3.39.0.v202508180233.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (34.97kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.wst.xml_core.feature_3.39.0.v202508302230.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (35.04kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.mylyn.commons.notifications.feed_4.8.0.v20250809-1918.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (35.01kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.wst.xml_ui.feature_3.39.0.v202508302230.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/features/ (35.2kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.mylyn.commons.repositories.http.core_4.8.0.v20250814-0553.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (39.68kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.mylyn.commons.xmlrpc_4.8.0.v20250813-0641.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (40.85kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.mylyn.monitor.core_4.8.0.v20250814-0647.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (43.01kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.jdt_3.19.1000.v20250905-0730.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (46.17kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.mylyn.commons.identity.core_4.8.0.v20250808-1925.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (48.51kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.mylyn.commons.repositories.core_4.8.0.v20250813-0647.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (52.08kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.mylyn.monitor.ui_4.8.0.v20250814-1811.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (52.45kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.wst.internet.cache_1.1.0.v202508180220.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (55.15kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.mylyn.commons.notifications.ui_4.8.0.v20250813-0648.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (62.56kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.wst.common.core_1.4.100.v202508180220.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (62.24kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.pde_3.13.3200.v20250905-0730.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (71.54kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.mylyn.commons.net_4.8.0.v20250809-1603.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (85.31kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.jetty.ee8.security_12.1.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (74.54kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.m2e.pde.target_2.1.3.20250709-0351.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (85.56kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.wst.web.ui_1.2.600.v202508301759.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (92.54kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.mylyn.commons.repositories.ui_4.8.0.v20250826-1201.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (94.94kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.mylyn.commons.screenshots_4.8.0.v20250808-1924.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (95.34kB)
+[2025-09-11 09:48:16] Fetching org.apache.commons.cli_1.10.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (105.63kB)
+[2025-09-11 09:48:16] Fetching org.eclipse.m2e.pde.ui_2.1.2.20250727-0612.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (108.5kB)
+[2025-09-11 09:48:17] Fetching org.eclipse.m2e.launching_2.1.101.20250727-0612.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (111.38kB)
+[2025-09-11 09:48:17] Fetching org.eclipse.jetty.session_12.1.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (115.19kB)
+[2025-09-11 09:48:17] Fetching org.eclipse.jdt.ui_3.35.100.v20250905-1111.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (10.84MB)
+[2025-09-11 09:48:17] Fetching org.eclipse.jdt.doc.user_3.15.2601.v20250826-0348.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (9.17MB)
+[2025-09-11 09:48:17] Fetching org.eclipse.pde.doc.user_3.17.200.v20250826-1655.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (5.98MB)
+[2025-09-11 09:48:17] Fetching org.eclipse.pde.ui_3.16.200.v20250813-2022.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (5.73MB)
+[2025-09-11 09:48:17] Fetching org.eclipse.m2e.maven.runtime_3.9.1100.20250811-2018.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (5.66MB)
+[2025-09-11 09:48:18] Fetching org.eclipse.jdt.core.manipulation_1.23.100.v20250806-2349.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (4.41MB)
+[2025-09-11 09:48:18] Fetching org.eclipse.jdt.core_3.43.0.v20250820-1501.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (4.28MB)
+[2025-09-11 09:48:18] Fetching org.eclipse.jdt.core.compiler.batch_3.43.0.v20250819-1513.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (3.17MB)
+[2025-09-11 09:48:18] Fetching org.eclipse.jpt.jpa.core_3.8.100.v202508311604.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (3.12MB)
+[2025-09-11 09:48:18] Fetching org.eclipse.jpt.jpa.ui_3.7.100.v202508311604.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (2.26MB)
+[2025-09-11 09:48:19] Fetching org.eclipse.jdt.debug.ui_3.15.100.v20250801-1103.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (2.02MB)
+[2025-09-11 09:48:19] Fetching org.eclipse.pde.core_3.21.0.v20250813-2022.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (1.53MB)
+[2025-09-11 09:48:19] Fetching org.eclipse.emf.ecore_2.40.0.v20250803-1633.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (1.34MB)
+[2025-09-11 09:48:19] Fetching org.apache.commons.commons-compress_1.28.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (1.07MB)
+[2025-09-11 09:48:19] Fetching org.eclipse.emf.codegen.ecore_2.43.0.v20250810-1438.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (1.14MB)
+[2025-09-11 09:48:19] Fetching org.eclipse.wst.sse.ui_1.7.1100.v202508302230.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (1.06MB)
+[2025-09-11 09:48:19] Fetching org.eclipse.wst.xml.ui_1.2.800.v202508302152.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (1.01MB)
+[2025-09-11 09:48:19] Fetching org.eclipse.xsd_2.21.0.v20250812-0843.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (1.01MB)
+[2025-09-11 09:48:19] Fetching org.eclipse.wst.server.ui_1.6.300.v202508220455.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (962.68kB)
+[2025-09-11 09:48:19] Fetching org.eclipse.jdt.debug_3.24.0.v20250729-0743.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (939.51kB)
+[2025-09-11 09:48:19] Fetching org.eclipse.pde.api.tools_1.3.900.v20250731-0948.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (932.99kB)
+[2025-09-11 09:48:19] Fetching org.eclipse.jst.j2ee.ui_1.2.500.v202508301753.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (865.81kB)
+[2025-09-11 09:48:19] Fetching org.eclipse.wst.xml.core_1.2.1000.v202508302152.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (823.32kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.m2e.core.ui_2.4.1.20250811-2022.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (798.93kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.lsp4e_0.18.26.202508141023.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (779.2kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.jst.jsp.core_1.4.900.v202508180420.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (732.62kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.jetty.util_12.1.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (702.86kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.jetty.server_12.1.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (677.15kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.draw2d_3.20.100.202508011427.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (642.09kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.cdt.core.win32.x86_64_12.2.0.202509030008.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (625.56kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.m2e.core_2.7.4.20250806-1328.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (620.45kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.jdt.launching_3.23.400.v20250812-0543.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (590.27kB)
+[2025-09-11 09:48:20] Fetching org.jsoup_1.21.2.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (488.64kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.wst.sse.core_1.2.1500.v202508302230.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (481.44kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.jetty.http_12.1.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (440.29kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.jetty.ee8.server_12.1.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (425.96kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.wst.common.modulecore_1.3.200.v202508180220.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (423.21kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.emf.codegen_2.27.0.v20250825-1255.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (389.89kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.m2e.editor_2.1.200.20250811-2022.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (372.23kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.jetty.io_12.1.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (363.45kB)
+[2025-09-11 09:48:20] Fetching net.bytebuddy.byte-buddy-agent_1.17.7.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (357.66kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.terminal.view.ui_1.0.0.v20250819-0800.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (299.16kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.mylyn.commons.ui_4.8.0.v20250810-0711.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (312.1kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.m2e.editor.lemminx_2.0.901.20250727-0612.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (239.6kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.xsd.edit_2.14.0.v20250812-0843.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (234.32kB)
+[2025-09-11 09:48:20] Fetching org.eclipse.wst.common.emf_1.2.800.v202508180220.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (232.14kB)
+[2025-09-11 09:48:21] Fetching org.eclipse.m2e.jdt_2.4.101.20250727-0653.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (163.18kB)
+[2025-09-11 09:48:21] Fetching org.commonmark_0.25.1.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (212.24kB)
+[2025-09-11 09:48:21] Fetching org.eclipse.mylyn.commons.workbench_4.8.0.v20250813-0645.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (161.67kB)
+[2025-09-11 09:48:21] Fetching org.eclipse.pde.ds.annotations_1.4.200.v20250728-1308.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (155.89kB)
+[2025-09-11 09:48:21] Fetching org.eclipse.jetty.security_12.1.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (155.44kB)
+[2025-09-11 09:48:21] Fetching org.eclipse.mylyn.commons.core_4.8.0.v20250808-1900.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (127.25kB)
+[2025-09-11 09:48:21] Fetching org.eclipse.jetty.ee8.servlet_12.1.0.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (142.44kB)
+[2025-09-11 09:48:21] Fetching org.eclipse.jem.util_2.2.100.v202508180220.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (122.8kB)
+[2025-09-11 09:48:21] Fetching org.eclipse.jst.jee_1.1.400.v202508180346.jar from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/plugins/ (121.29kB)
+[2025-09-11 09:48:22] Mirrored 101 artifacts from https://mirror.kakao.com/eclipse/releases/2025-09/202509101001/ at 24,331kb/s
+[2025-09-11 09:48:22] Mirrored 1 artifacts from https://mirrors.aliyun.com/eclipse//releases/2025-09/202509101001/ at 82kb/s
+[2025-09-11 09:48:22] Mirrored 1 artifacts from https://ftp.yz.yamagata-u.ac.jp/pub/eclipse/releases/2025-09/202509101001/ at 75kb/s
+[2025-09-11 09:48:22] Mirrored 1 artifacts from https://mirrors.nju.edu.cn/eclipse//releases/2025-09/202509101001/ at 26kb/s
+[2025-09-11 09:48:22] Mirrored 1 artifacts from https://eclipse.mirror.rafal.ca/releases/2025-09/202509101001/ at 24kb/s
+[2025-09-11 09:48:22] Mirrored 1 artifacts from https://download.eclipse.org/releases/2025-09/202509101001/ at 20kb/s
+[2025-09-11 09:48:22] Mirrored 1 artifacts from https://mirror.csclub.uwaterloo.ca/eclipse/releases/2025-09/202509101001/ at 19kb/s
+[2025-09-11 09:48:22] Mirrored 1 artifacts from https://mirror.cs.odu.edu/eclipse/releases/2025-09/202509101001/ at 19kb/s
+[2025-09-11 09:48:22] Mirrored 1 artifacts from https://mirrors.xmission.com/eclipse/releases/2025-09/202509101001/ at 18kb/s
+[2025-09-11 09:48:22] Mirrored 1 artifacts from https://mirror.library.ucy.ac.cy/eclipse/releases/2025-09/202509101001/ at 0kb/s with 1 failures
+[2025-09-11 09:48:22] Collected 109 artifacts for https://download.eclipse.org/releases/2025-09 in 10.249s
+[2025-09-11 09:49:09] Installing net.bytebuddy.byte-buddy-agent [1.17.7]
+[2025-09-11 09:49:09] Installing org.apache.commons.cli [1.10.0]
+[2025-09-11 09:49:09] Installing org.apache.commons.commons-compress [1.28.0]
+[2025-09-11 09:49:09] Installing org.commonmark [0.25.1]
+[2025-09-11 09:49:09] Installing org.eclipse.cdt.core.win32.x86_64 [12.2.0.202509030008]
+[2025-09-11 09:49:09] Installing org.eclipse.draw2d [3.20.100.202508011427]
+[2025-09-11 09:49:09] Installing org.eclipse.draw2d.feature.group [3.25.0.202508011427]
+[2025-09-11 09:49:09] Installing org.eclipse.emf.codegen [2.27.0.v20250825-1255]
+[2025-09-11 09:49:09] Installing org.eclipse.emf.codegen.ecore [2.43.0.v20250810-1438]
+[2025-09-11 09:49:09] Installing org.eclipse.emf.codegen.ecore.feature.group [2.43.0.v20250810-1438]
+[2025-09-11 09:49:09] Installing org.eclipse.emf.codegen.feature.group [2.28.0.v20250825-1255]
+[2025-09-11 09:49:09] Installing org.eclipse.emf.ecore [2.40.0.v20250803-1633]
+[2025-09-11 09:49:09] Installing org.eclipse.emf.ecore.feature.group [2.41.0.v20250803-1633]
+[2025-09-11 09:49:09] Installing org.eclipse.emf.feature.group [2.43.0.v20250825-1255]
+[2025-09-11 09:49:09] Installing org.eclipse.gef.feature.group [3.25.0.202508011427]
+[2025-09-11 09:49:09] Installing org.eclipse.jdt [3.19.1000.v20250905-0730]
+[2025-09-11 09:49:09] Installing org.eclipse.jdt.core [3.43.0.v20250820-1501]
+[2025-09-11 09:49:09] Installing org.eclipse.jdt.core.compiler.batch [3.43.0.v20250819-1513]
+[2025-09-11 09:49:09] Installing org.eclipse.jdt.core.manipulation [1.23.100.v20250806-2349]
+[2025-09-11 09:49:09] Installing org.eclipse.jdt.debug [3.24.0.v20250729-0743]
+[2025-09-11 09:49:09] Installing org.eclipse.jdt.debug.ui [3.15.100.v20250801-1103]
+[2025-09-11 09:49:09] Installing org.eclipse.jdt.doc.user [3.15.2601.v20250826-0348]
+[2025-09-11 09:49:09] Installing org.eclipse.jdt.feature.group [3.20.300.v20250905-1111]
+[2025-09-11 09:49:09] Installing org.eclipse.jdt.launching [3.23.400.v20250812-0543]
+[2025-09-11 09:49:09] Installing org.eclipse.jdt.ui [3.35.100.v20250905-1111]
+[2025-09-11 09:49:09] Installing org.eclipse.jem.util [2.2.100.v202508180220]
+[2025-09-11 09:49:09] Installing org.eclipse.jetty.ee8.security [12.1.0]
+[2025-09-11 09:49:09] Installing org.eclipse.jetty.ee8.server [12.1.0]
+[2025-09-11 09:49:09] Installing org.eclipse.jetty.ee8.servlet [12.1.0]
+[2025-09-11 09:49:09] Installing org.eclipse.jetty.http [12.1.0]
+[2025-09-11 09:49:09] Installing org.eclipse.jetty.io [12.1.0]
+[2025-09-11 09:49:09] Installing org.eclipse.jetty.security [12.1.0]
+[2025-09-11 09:49:09] Installing org.eclipse.jetty.server [12.1.0]
+[2025-09-11 09:49:09] Installing org.eclipse.jetty.session [12.1.0]
+[2025-09-11 09:49:09] Installing org.eclipse.jetty.util [12.1.0]
+[2025-09-11 09:49:09] Installing org.eclipse.jpt.jpa.core [3.8.100.v202508311604]
+[2025-09-11 09:49:09] Installing org.eclipse.jpt.jpa.feature.feature.group [3.8.100.v202508311604]
+[2025-09-11 09:49:09] Installing org.eclipse.jpt.jpa.ui [3.7.100.v202508311604]
+[2025-09-11 09:49:09] Installing org.eclipse.jst.enterprise_core.feature.feature.group [3.39.0.v202508301800]
+[2025-09-11 09:49:09] Installing org.eclipse.jst.enterprise_userdoc.feature.feature.group [3.39.0.v202508301800]
+[2025-09-11 09:49:09] Installing org.eclipse.jst.j2ee.ui [1.2.500.v202508301753]
+[2025-09-11 09:49:09] Installing org.eclipse.jst.jee [1.1.400.v202508180346]
+[2025-09-11 09:49:09] Installing org.eclipse.jst.jsp.core [1.4.900.v202508180420]
+[2025-09-11 09:49:09] Installing org.eclipse.jst.web_core.feature.feature.group [3.39.0.v202508180347]
+[2025-09-11 09:49:09] Installing org.eclipse.jst.web_userdoc.feature.feature.group [3.39.0.v202508180347]
+[2025-09-11 09:49:09] Installing org.eclipse.lsp4e [0.18.26.202508141023]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.core [2.7.4.20250806-1328]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.core.ui [2.4.1.20250811-2022]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.editor [2.1.200.20250811-2022]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.editor.lemminx [2.0.901.20250727-0612]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.feature.feature.group [2.9.1.20250811-2022]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.jdt [2.4.101.20250727-0653]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.launching [2.1.101.20250727-0612]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.lemminx.feature.feature.group [2.6.101.20250727-0612]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.maven.runtime [3.9.1100.20250811-2018]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.pde.connector [2.2.101.20250727-0612]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.pde.feature.feature.group [2.3.500.20250727-0612]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.pde.target [2.1.3.20250709-0351]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.pde.ui [2.1.2.20250727-0612]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.profiles.core [2.2.101.20250727-0612]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.core [4.8.0.v20250808-1900]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.feature.feature.group [4.8.0.v20250813-0645]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.identity.core [4.8.0.v20250808-1925]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.identity.ui [4.8.0.v20250809-1505]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.net [4.8.0.v20250809-1603]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.notifications.core [4.8.0.v20250809-1602]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.notifications.feature.feature.group [4.8.0.v20250813-0648]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.notifications.feed [4.8.0.v20250809-1918]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.notifications.ui [4.8.0.v20250813-0648]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.repositories.core [4.8.0.v20250813-0647]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.repositories.feature.feature.group [4.8.0.v20250826-1201]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.repositories.http.core [4.8.0.v20250814-0553]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.repositories.ui [4.8.0.v20250826-1201]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.screenshots [4.8.0.v20250808-1924]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.ui [4.8.0.v20250810-0711]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.workbench [4.8.0.v20250813-0645]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.xmlrpc [4.8.0.v20250813-0641]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.monitor.core [4.8.0.v20250814-0647]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.monitor.feature.feature.group [4.8.0.v20250814-1811]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.monitor.ui [4.8.0.v20250814-1811]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.versions.core [4.8.0.v20250821-0544]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.versions.feature.feature.group [4.8.0.v20250821-0548]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.versions.ui [4.8.0.v20250821-0548]
+[2025-09-11 09:49:09] Installing org.eclipse.pde [3.13.3200.v20250905-0730]
+[2025-09-11 09:49:09] Installing org.eclipse.pde.api.tools [1.3.900.v20250731-0948]
+[2025-09-11 09:49:09] Installing org.eclipse.pde.core [3.21.0.v20250813-2022]
+[2025-09-11 09:49:09] Installing org.eclipse.pde.doc.user [3.17.200.v20250826-1655]
+[2025-09-11 09:49:09] Installing org.eclipse.pde.ds.annotations [1.4.200.v20250728-1308]
+[2025-09-11 09:49:09] Installing org.eclipse.pde.feature.group [3.16.400.v20250905-0730]
+[2025-09-11 09:49:09] Installing org.eclipse.pde.ui [3.16.200.v20250813-2022]
+[2025-09-11 09:49:09] Installing org.eclipse.terminal.view.ui [1.0.0.v20250819-0800]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.common.core [1.4.100.v202508180220]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.common.emf [1.2.800.v202508180220]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.common.modulecore [1.3.200.v202508180220]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.common_core.feature.feature.group [3.39.0.v202508180233]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.common_ui.feature.feature.group [3.39.0.v202508180233]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.internet.cache [1.1.0.v202508180220]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.server.ui [1.6.300.v202508220455]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.sse.core [1.2.1500.v202508302230]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.sse.ui [1.7.1100.v202508302230]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.web.ui [1.2.600.v202508301759]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.xml.core [1.2.1000.v202508302152]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.xml.ui [1.2.800.v202508302152]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.xml_core.feature.feature.group [3.39.0.v202508302230]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.xml_ui.feature.feature.group [3.39.0.v202508302230]
+[2025-09-11 09:49:09] Installing org.eclipse.xsd [2.21.0.v20250812-0843]
+[2025-09-11 09:49:09] Installing org.eclipse.xsd.edit [2.14.0.v20250812-0843]
+[2025-09-11 09:49:09] Installing org.jsoup [1.21.2]
+[2025-09-11 09:49:09] Installing org.eclipse.draw2d.feature.jar [3.25.0.202508011427]
+[2025-09-11 09:49:09] Installing org.eclipse.emf.codegen.ecore.feature.jar [2.43.0.v20250810-1438]
+[2025-09-11 09:49:09] Installing org.eclipse.emf.codegen.feature.jar [2.28.0.v20250825-1255]
+[2025-09-11 09:49:09] Installing org.eclipse.emf.ecore.feature.jar [2.41.0.v20250803-1633]
+[2025-09-11 09:49:09] Installing org.eclipse.emf.feature.jar [2.43.0.v20250825-1255]
+[2025-09-11 09:49:09] Installing org.eclipse.gef.feature.jar [3.25.0.202508011427]
+[2025-09-11 09:49:09] Installing org.eclipse.jdt.feature.jar [3.20.300.v20250905-1111]
+[2025-09-11 09:49:09] Installing org.eclipse.jpt.jpa.feature.feature.jar [3.8.100.v202508311604]
+[2025-09-11 09:49:09] Installing org.eclipse.jst.enterprise_core.feature.feature.jar [3.39.0.v202508301800]
+[2025-09-11 09:49:09] Installing org.eclipse.jst.enterprise_userdoc.feature.feature.jar [3.39.0.v202508301800]
+[2025-09-11 09:49:09] Installing org.eclipse.jst.web_core.feature.feature.jar [3.39.0.v202508180347]
+[2025-09-11 09:49:09] Installing org.eclipse.jst.web_userdoc.feature.feature.jar [3.39.0.v202508180347]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.feature.feature.jar [2.9.1.20250811-2022]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.lemminx.feature.feature.jar [2.6.101.20250727-0612]
+[2025-09-11 09:49:09] Installing org.eclipse.m2e.pde.feature.feature.jar [2.3.500.20250727-0612]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.feature.feature.jar [4.8.0.v20250813-0645]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.identity.feature.feature.group [4.8.0.v20250809-1505]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.identity.feature.feature.jar [4.8.0.v20250809-1505]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.notifications.feature.feature.jar [4.8.0.v20250813-0648]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.commons.repositories.feature.feature.jar [4.8.0.v20250826-1201]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.monitor.feature.feature.jar [4.8.0.v20250814-1811]
+[2025-09-11 09:49:09] Installing org.eclipse.mylyn.versions.feature.feature.jar [4.8.0.v20250821-0548]
+[2025-09-11 09:49:09] Installing org.eclipse.pde.feature.jar [3.16.400.v20250905-0730]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.common_core.feature.feature.jar [3.39.0.v202508180233]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.common_ui.feature.feature.jar [3.39.0.v202508180233]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.xml_core.feature.feature.jar [3.39.0.v202508302230]
+[2025-09-11 09:49:09] Installing org.eclipse.wst.xml_ui.feature.feature.jar [3.39.0.v202508302230]
+[2025-09-11 09:49:09] Preparing to commit the provisioning operation.
+[2025-09-11 09:49:09] Committing the provisioning operation.
+[2025-09-11 09:49:10] 
+[2025-09-11 09:50:10] Executing manual tasks
+[2025-09-11 09:50:10] OpenJDK Runtime Environment 21.0.8+9-LTS
+[2025-09-11 09:50:10] Product self.product.version
+[2025-09-11 09:50:10] Workspace C:\javaDev\javaStudy
+[2025-09-11 09:50:10] Bundle org.eclipse.oomph.setup 1.32.0.v20250612-1417, build=1015, branch=1bced3d426a610dcf456fc56e0f2c5d7b03be650
+[2025-09-11 09:50:10] Bundle org.eclipse.oomph.setup.core 1.34.0.v20250509-1106, build=1015, branch=1bced3d426a610dcf456fc56e0f2c5d7b03be650
+[2025-09-11 09:50:10] Bundle org.eclipse.oomph.setup.p2 1.22.0.v20250302-1233, build=1015, branch=1bced3d426a610dcf456fc56e0f2c5d7b03be650
+[2025-09-11 09:50:10] Performing P2 Director (Eclipse IDE Release Updates)
+[2025-09-11 09:50:10] Offline = false
+[2025-09-11 09:50:10] Mirrors = true
+[2025-09-11 09:50:10] Resolving 94 requirements from 7 repositories to C:\javaDev\eclipse
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.jsf.apache.trinidad.tagsupport.feature.feature.group [2.8.0,2.9.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.buildship.feature.group [3.1.0,3.2.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:epp.package.jee [4.36.0,4.37.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jaxb.eclipselink.feature.feature.group [1.4.0,1.5.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.enterprise_ui.feature.feature.group [3.38.0,3.39.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sdk.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jgit.feature.group [7.3.0,7.4.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.results.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.jdt.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.schemaobjecteditor.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.intro.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.oda.designer.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.oda.designer.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.pde.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jpa.eclipselink.feature.feature.group [3.4.0,3.5.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.ingres.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.github.feature.feature.group [6.8.0,6.9.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.wikitext.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.oomph.setup.feature.group [1.36.0,1.37.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm4e.language_pack.feature.feature.group [0.14.0,0.15.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.msft.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.jdt.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqltools.doc.user.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.oracle.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.mysql.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sdk.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm4e.feature.feature.group [0.14.0,0.15.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tips.feature.feature.group [0.4.0,0.5.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wst.xsl.feature.feature.group [1.3.0,1.4.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.pde.feature.group [3.16.0,3.17.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.cxf.feature.feature.group [1.1.0,1.2.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.reviews.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.jenkins.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.justj.epp.feature.group [21.0.0,21.1.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.doc.user.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.jdbc.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jsf.feature.feature.group [3.14.0,3.15.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.webpageeditor.feature.feature.group [2.12.0,2.13.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.eclemma.feature.feature.group [3.1.0,3.2.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wst.server_adapters.feature.feature.group [3.36.0,3.37.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.ibm.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jaxb.feature.feature.group [1.5.0,1.6.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sybase.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jdt.bcoview.feature.feature.group [1.2.0,1.3.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.apache.derby.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.jaxws.feature.feature.group [1.2.0,1.3.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.ide.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.common.doc.user.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.ddl.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.server_adapters.ext.feature.feature.group [3.4.0,3.5.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.egit.feature.group [7.3.0,7.4.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.logback.feature.feature.group [2.7.0,2.8.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jdt.feature.group [3.20.0,3.21.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.hsqldb.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.doc.user.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.feature.feature.group [1.6.0,1.7.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.jaxws.dom.feature.feature.group [1.0.0,1.1.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.jsf.feature.feature.group [1.6.0,1.7.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.common.eclipselink.feature.feature.group [1.3.0,1.4.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wildwebdeveloper.embedder.node.feature.feature.group [1.2.0,1.3.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.data.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm.terminal.feature.feature.group [12.1.0,12.2.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wildwebdeveloper.feature.feature.group [1.3.0,1.4.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.commons.activity.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.oda.designer.core.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.common.feature.feature.group [1.5.0,1.6.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.ws.axis2tools.feature.feature.group [1.2.0,1.3.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.feature.feature.group [2.9.0,2.10.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.pde.feature.feature.group [2.3.0,2.4.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.git.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.modelbase.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.jaxrs.feature.feature.group [1.6.0,1.7.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.parsers.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sqlite.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.postgresql.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.egit.feature.feature.group [4.7.0,4.8.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.common.fproj.enablement.jdt.feature.group [3.37.0,3.38.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wst.common.fproj.feature.group [3.7.0,3.8.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.server_adapters.feature.feature.group [3.38.0,3.39.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.epp.mpc.feature.group [1.12.0,1.13.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.sap.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.ddlgen.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.enablement.oda.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.connectivity.oda.feature.feature.group [1.15.0,1.16.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.platform.feature.group [4.36.0,4.37.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.wtp.jpa.feature.feature.group [1.6.0,1.7.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jpt.jpa.feature.feature.group [3.8.0,3.9.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.datatools.sqldevtools.sqlbuilder.feature.feature.group [1.16.0,1.17.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.server_ui.feature.feature.group [3.4.0,3.5.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jst.web_ui.feature.feature.group [3.37.0,3.38.0)
+[2025-09-11 09:50:10] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.lemminx.feature.feature.group [2.6.0,2.7.0)
+[2025-09-11 09:50:10] Repository https://download.eclipse.org/releases/latest
+[2025-09-11 09:50:10] Repository https://download.eclipse.org/justj/epp/release/latest
+[2025-09-11 09:50:10] Repository https://download.eclipse.org/releases/2025-09
+[2025-09-11 09:50:10] Repository https://download.eclipse.org/eclipse/updates/4.37
+[2025-09-11 09:50:10] Repository https://download.eclipse.org/webtools/repository/latest
+[2025-09-11 09:50:10] Repository https://download.eclipse.org/technology/m2e/releases/latest
+[2025-09-11 09:50:10] Repository https://download.eclipse.org/technology/epp/packages/latest/
+[2025-09-11 09:50:22] Calculating requirements and dependencies.
+[2025-09-11 09:50:24] Computing prerequisite plan
+[2025-09-11 09:50:24] No software updates are available
+[2025-09-11 09:50:24] 

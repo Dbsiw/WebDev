@@ -1,0 +1,49 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<%--
+		JSP ---- 서버 ---- JSP
+		 |				   |
+		 -------------------
+		 	 | 새로 생성되는 파일 => new
+		Ajax 동작 순서
+		------------
+		Ajax : 페이지 전체를 새로고침을 하지 않고
+			   서버에서 필요한 데이터만 주고 받는 기술
+			   => Vue,React,next,nust...
+			   => jquery : 4,5
+		  | ==> axios
+		  
+		  1) 이벤트 발생(버튼 클릭 => window.onload...)
+		  		   |	$(btn
+		  2) XMLHttpRequest 객체 생성
+		  	 -------------- 브라우저안에 존재
+		  	 		|
+		  3) 요청 설정
+		  	 => method / url / data
+		  	 	| GET/POST
+		  	 		|	$.ajax({
+		  	 				type: 'post',
+		  	 				url: ~,
+		  	 				data:{}
+		  	 			})
+		  4) 요청 전송 (서버로 요청사항 전송)
+		  			|
+		  5) 서버가 요청 처리후 응답 (JSON,XML)
+		  			|
+		  6) 응답을 받아서 Callback실행
+		  			|	success:function(result)
+		  7) 화면에 출력
+		  			
+			   
+			   
+--%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+</body>
+</html>

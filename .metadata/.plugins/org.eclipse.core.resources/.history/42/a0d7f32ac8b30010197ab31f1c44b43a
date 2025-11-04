@@ -1,0 +1,22 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" href="https://max"
+<style type="text.">
+</head>
+<body>
+<div class="container">
+<div class="row">
+<h1 class="text-center">회원가입</h1>
+<tr>
+<th width=20%>
+<input type=text size=7 name="post1" readonly>-
+<input type=text size-7 name="post1" readonly>
+<input tyep=button value="우편번호검색"
+id="postBtn" class="btn-sm btn-danger">
+</body>
+</html>

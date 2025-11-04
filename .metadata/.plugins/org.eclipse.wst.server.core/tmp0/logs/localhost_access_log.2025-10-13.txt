@@ -1,0 +1,17 @@
+127.0.0.1 - - [13/Oct/2025:10:25:19 +0900] "GET / HTTP/1.1" 404 808
+127.0.0.1 - - [13/Oct/2025:10:25:42 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:10:25:43 +0900] "GET /JSPBasicProject_1/jsp/basic_1.jsp HTTP/1.1" 500 2277
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:10:25:43 +0900] "GET /favicon.ico HTTP/1.1" 404 819
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:12:49:30 +0900] "GET /JSPBasicProject_1/jsp/basic_6.jsp HTTP/1.1" 200 511
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:12:49:30 +0900] "GET /JSPBasicProject_1/jsp/mm2.jpg HTTP/1.1" 200 36041
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:12:49:30 +0900] "GET /JSPBasicProject_1/jsp/mm1.jpg HTTP/1.1" 200 25041
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:12:49:30 +0900] "GET /JSPBasicProject_1/jsp/mm3.jpg HTTP/1.1" 200 25650
+127.0.0.1 - - [13/Oct/2025:16:50:16 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:16:50:16 +0900] "GET /JSPBasicProject_2/ HTTP/1.1" 404 830
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:16:50:54 +0900] "GET /JSPBasicProject_2/emp/list.jsp HTTP/1.1" 500 7423
+127.0.0.1 - - [13/Oct/2025:16:51:49 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:16:51:50 +0900] "GET /JSPBasicProject_2/emp/list.jsp HTTP/1.1" 500 9838
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:16:57:31 +0900] "GET /JSPBasicProject_2/emp/list.jsp HTTP/1.1" 200 5698
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:16:57:31 +0900] "GET /JSPBasicProject_2/emp/table.css HTTP/1.1" 200 753
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:16:57:35 +0900] "GET /JSPBasicProject_2/emp/detail.jsp?empno=7369 HTTP/1.1" 200 1173
+0:0:0:0:0:0:0:1 - - [13/Oct/2025:16:57:35 +0900] "GET /JSPBasicProject_2/emp/detail.jsp?empno=7369 HTTP/1.1" 200 1173

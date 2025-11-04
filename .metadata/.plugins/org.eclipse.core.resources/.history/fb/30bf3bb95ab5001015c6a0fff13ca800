@@ -1,0 +1,41 @@
+package com.sist.model;
+import java.text.SimpleDateFormat;
+import java.util.*;
+
+import com.sist.controller.Controller;
+import com.sist.controller.RequestMapping;
+
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+@Controller
+public class ReserveModel {
+	@RequestMapping("ajax/reserve.do")
+	public String reserve(HttpServletRequest request,
+			HttpServletResponse response)
+	{
+		return "../main/main.jsp";
+	}
+	@RequestMapping("ajax/diary.do")
+	public String diary(HttpServletRequest request,
+			HttpServletResponse response)
+	{
+		String today=new SimpleDateFormat("yyyy-MM-dd").format(null);
+		String strYear=request.getParameter("year");
+		String strMonth=request.getParameter("Month");
+		StringTokenizer st=new StringTokenizer(today,"-");
+		String sy=st.nextToken();
+		String sm=st.nextToken();
+		String sd=st.nextToken();
+		if(strYear==null)
+		{
+			strYear=sy;
+		}
+		if(strMonth==null)
+		{
+			strMonth=sm;
+		}
+		String strDay=sd;
+		
+		return "../main/main.jsp";
+	}
+}

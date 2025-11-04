@@ -1,0 +1,27 @@
+package com.sist.model;
+
+import com.sist.controller.Controller;
+import com.sist.controller.RequestMapping;
+
+import java.util.*;
+import com.sist.vo.*;
+
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+
+import com.sist.dao.*;
+
+@Controller
+public class ReplyBoardModel {
+  @RequestMapping("board/list.do")
+  public String board_list(HttpServletRequest request,
+		  HttpServletResponse response)
+  {
+	  String page=request.getParameter("page");
+	  // HttpServletRequest는 사용하지 않는다
+	  // 스프링 board_list(int page)
+	  // 스프링 board_insert(BoardVO vo)
+	  request.setAttribute("main_jsp", "../replyboard/list.jsp");
+	  return "../main/main,jsp";
+  }
+}

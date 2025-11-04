@@ -1,0 +1,35 @@
+Signature-Version: 1.0
+Created-By: 11.0.24 (Eclipse Adoptium)
+SHA-256-Digest-Manifest: HA94khPgXjOx5V3M88BNqXr7A0VNZBjtw/0rv7GCfJE=
+SHA-256-Digest-Manifest-Main-Attributes: CXiiUHCHIo4/P4vdLVbvG2c7hrYNilg
+ lWD9NXpTB1E0=
+
+Name: META-INF/maven/org.eclipse.epp/org.eclipse.epp.package.common/pom.
+ xml
+SHA-256-Digest: uWjV2hBqIosLaEmxSQgOlDRb4QiumwylIF1y0dX2c9s=
+
+Name: about.html
+SHA-256-Digest: CLPBwuGGd87ncwFcy1yuXHxb4IoVLHBzrlP8ReflHc0=
+
+Name: plugin.xml
+SHA-256-Digest: KMSPbqAnPRgQTLPe/rIyAQAL4SchKpkocBHgfMXbJjM=
+
+Name: icons/star@2x.png
+SHA-256-Digest: xIJJaBSyCWWGm00DPxegfyM1TzyB4cMZp7riKu7vclQ=
+
+Name: org/eclipse/epp/common/ContributeHandler.class
+SHA-256-Digest: YHeTNoNulPzRUlysP54T/yFUlR6LfzbXDVbv8I2+T7g=
+
+Name: icons/star.png
+SHA-256-Digest: 5x8il0pqc6F6+gQ9F1W/1zEFUAeaufjMkt0CMfRTYFY=
+
+Name: plugin.properties
+SHA-256-Digest: cAC3UKLntKZ+a7ZPdtbXmQRNGtJMWkLNsj3hwRRNMQw=
+
+Name: splash.bmp
+SHA-256-Digest: oRxjHH6WU7BmvitQw+iIpuVKYzcoSL0MFSzRGw8JCKk=
+
+Name: META-INF/maven/org.eclipse.epp/org.eclipse.epp.package.common/pom.
+ properties
+SHA-256-Digest: oN6j/W/3wEcOwcQpNyA0kWOm7rjBOxFF93zOCh0cES8=
+

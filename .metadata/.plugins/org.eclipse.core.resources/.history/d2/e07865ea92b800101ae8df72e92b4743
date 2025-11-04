@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.sist.mapper.camp-mapper">  
+  <select id="campingListData" resultType="CampingVO"
+   parameterType="hashmap"
+  >
+    SELECT id,name,url,image,telephone,price_min,price_max,street_address,region
+    FROM (SELECT id,name,url,image,telephone,price_min,price_max,street_address,region,rownum as num
+    FROM (SELECT id,name,url,image,telephone,price_min,price_max,street_address,region
+    FROM camping ORDER BY fno ASC))
+    WHERE num BETWEEN #{start} AND #{end}
+  </select>
+  <select id="campingTotalPage" resultType="int">
+    SELECT CEIL(COUNT(*)/12.0) FROM camping
+  </select>
+</mapper>

@@ -1,0 +1,33 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<%--
+	1. 라이브러리 로드
+		<script src="http"//code.jquery.com/jquery.com/jquery.js"></script>
+		=> 라이브러리 충돌 (include)
+					   -------- 모든 라이브러리는 main.jsp
+	2. JQuery는 자바스크립트 라이브러리다
+	   => 자바스크립트의 기본 문법 사항
+	   => 변수 : let / const => 데이터베이스에서 값을 받는 경우
+	   	  if()
+	   	  {
+	   	  	let a=10 : 자동 메모리 해제
+	   	  	var b=20 : 메모리 해제가 안된다
+	   	  }
+	   	  
+	   => 데이터형 : number,string,date,boolean,null,undefined
+	   		=> 형변환 : Number("10"),parseInt("10")
+	   				  String(10) , Boolean(1) = true
+	   				  			   Boolean(0) = false
+	   => 연산자
+	   => 제어문
+ --%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+</body>
+</html>

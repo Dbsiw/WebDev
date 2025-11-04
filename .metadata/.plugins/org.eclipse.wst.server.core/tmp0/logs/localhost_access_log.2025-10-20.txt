@@ -1,0 +1,9 @@
+127.0.0.1 - - [20/Oct/2025:14:49:16 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [20/Oct/2025:14:49:18 +0900] "GET /JSPBasicProject_7/session_exam/food_list.jsp HTTP/1.1" 200 6491
+0:0:0:0:0:0:0:1 - - [20/Oct/2025:14:49:18 +0900] "GET /favicon.ico HTTP/1.1" 404 819
+0:0:0:0:0:0:0:1 - - [20/Oct/2025:14:49:20 +0900] "GET /JSPBasicProject_7/session_exam/food_detail.jsp?fno=1 HTTP/1.1" 500 9963
+127.0.0.1 - - [20/Oct/2025:16:26:53 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [20/Oct/2025:16:26:54 +0900] "GET /JSPFrontProject_1/js/js_basic_2.jsp HTTP/1.1" 200 562
+0:0:0:0:0:0:0:1 - - [20/Oct/2025:16:28:30 +0900] "GET /JSPFrontProject_1/js/js_basic_2.jsp HTTP/1.1" 200 625
+0:0:0:0:0:0:0:1 - - [20/Oct/2025:16:29:14 +0900] "GET /JSPFrontProject_1/js/js_basic_2.jsp HTTP/1.1" 200 643
+0:0:0:0:0:0:0:1 - - [20/Oct/2025:16:36:52 +0900] "GET /JSPFrontProject_1/js/js_basic_2.jsp HTTP/1.1" 200 977

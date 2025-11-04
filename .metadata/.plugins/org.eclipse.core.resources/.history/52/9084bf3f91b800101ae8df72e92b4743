@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.sist.mapper.camp-mapper">
+ID             NOT NULL NUMBER         
+NAME           NOT NULL VARCHAR2(200)  
+URL                     VARCHAR2(500)  
+IMAGE                   VARCHAR2(1000) 
+TELEPHONE               VARCHAR2(50)   
+PRICE_MIN               NUMBER         
+PRICE_MAX               NUMBER         
+STREET_ADDRESS          VARCHAR2(300)  
+LOCALITY                VARCHAR2(100)  
+REGION                  VARCHAR2(100)  
+POSTAL_CODE             VARCHAR2(20)   
+COUNTRY                 VARCHAR2(100)  
+DESCRIPTION             CLOB           
+KEYWORDS                VARCHAR2(500)  
+REG_DATE                DATE    
+  <select id="campingListData" resultType="FoodVO"
+   parameterType="hashmap"
+  >
+    SELECT fno,name,type,address,poster,likecount,replycount,num
+    FROM (SELECT fno,name,type,address,poster,likecount,replycount,rownum as num
+    FROM (SELECT fno,name,type,address,poster,likecount,replycount 
+    FROM menupan_food ORDER BY fno ASC))
+    WHERE num BETWEEN #{start} AND #{end}
+  </select>
+  <select id="foodTotalPage" resultType="int">
+    SELECT CEIL(COUNT(*)/12.0) FROM menupan_food
+  </select>
+</mapper>

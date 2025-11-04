@@ -1,0 +1,2264 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<repository name='C:\javaDev\eclipse\.eclipseextension' type='org.eclipse.equinox.p2.artifact.repository.simpleRepository' version='1.0.0'>
+  <properties size='3'>
+    <property name='p2.timestamp' value='1757551782758'/>
+    <property name='org.eclipse.update.site.policy' value='USER-EXCLUDE'/>
+    <property name='org.eclipse.update.site.list' value=''/>
+  </properties>
+  <mappings size='3'>
+    <rule filter='(&amp; (classifier=osgi.bundle))' output='${repoUrl}/plugins/${id}_${version}.jar'/>
+    <rule filter='(&amp; (classifier=binary))' output='${repoUrl}/binary/${id}_${version}'/>
+    <rule filter='(&amp; (classifier=org.eclipse.update.feature))' output='${repoUrl}/features/${id}_${version}.jar'/>
+  </mappings>
+  <artifacts size='226'>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.garbagecollector' version='1.3.600.v20250323-0538'>
+      <properties size='2'>
+        <property name='artifact.size' value='29072'/>
+        <property name='download.size' value='29072'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.garbagecollector_1.3.600.v20250323-0538.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.garbagecollector_1.3.600.v20250323-0538.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.help' version='2.3.2200.v20250528-1830'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.help_2.3.2200.v20250528-1830/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.help_2.3.2200.v20250528-1830'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.git.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='25411'/>
+        <property name='download.size' value='25411'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.git.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.git.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.jgit.gpg.bc' version='7.3.0.202506031305-r'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.jgit.gpg.bc_7.3.0.202506031305-r/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.jgit.gpg.bc_7.3.0.202506031305-r'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.builds.core' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='216787'/>
+        <property name='download.size' value='216787'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.builds.core_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.builds.core_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.tasks.bugs' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='97961'/>
+        <property name='download.size' value='97961'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.tasks.bugs_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.tasks.bugs_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.oomph.setup' version='1.32.0.v20250521-1019'>
+      <properties size='2'>
+        <property name='artifact.size' value='377495'/>
+        <property name='download.size' value='377495'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.oomph.setup_1.32.0.v20250521-1019.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.oomph.setup_1.32.0.v20250521-1019.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.egit.doc' version='7.3.0.202506031305-r'>
+      <properties size='2'>
+        <property name='artifact.size' value='5344023'/>
+        <property name='download.size' value='5344023'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.egit.doc_7.3.0.202506031305-r.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.egit.doc_7.3.0.202506031305-r.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.jsp.jasper' version='1.2.300.v20250519-0531'>
+      <properties size='2'>
+        <property name='artifact.size' value='31790'/>
+        <property name='download.size' value='31790'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.jsp.jasper_1.2.300.v20250519-0531.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.jsp.jasper_1.2.300.v20250519-0531.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.security.ui' version='1.4.500.v20250521-0417'>
+      <properties size='2'>
+        <property name='artifact.size' value='179584'/>
+        <property name='download.size' value='179584'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.security.ui_1.4.500.v20250521-0417.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.security.ui_1.4.500.v20250521-0417.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.ecf.filetransfer.feature' version='3.15.0.v20250115-0406'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.ecf.filetransfer.feature_3.15.0.v20250115-0406/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.ecf.filetransfer.feature_3.15.0.v20250115-0406'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.nebula.cwt' version='1.1.0.202402091246'>
+      <properties size='2'>
+        <property name='artifact.size' value='162934'/>
+        <property name='download.size' value='162934'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.nebula.cwt_1.1.0.202402091246.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.nebula.cwt_1.1.0.202402091246.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.text.quicksearch' version='1.3.100.v20250423-1201'>
+      <properties size='2'>
+        <property name='artifact.size' value='109207'/>
+        <property name='download.size' value='109207'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.text.quicksearch_1.3.100.v20250423-1201.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.text.quicksearch_1.3.100.v20250423-1201.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.equinox.p2.user.ui' version='2.4.2800.v20250521-0421'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.equinox.p2.user.ui_2.4.2800.v20250521-0421/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.equinox.p2.user.ui_2.4.2800.v20250521-0421'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.expressions' version='3.9.400.v20240413-1529'>
+      <properties size='2'>
+        <property name='artifact.size' value='97692'/>
+        <property name='download.size' value='97692'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.core.expressions_3.9.400.v20240413-1529.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.core.expressions_3.9.400.v20240413-1529.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.help.ui' version='4.7.0.v20250507-1554'>
+      <properties size='2'>
+        <property name='artifact.size' value='1349565'/>
+        <property name='download.size' value='1349565'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.help.ui_4.7.0.v20250507-1554.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.help.ui_4.7.0.v20250507-1554.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.tasks.activity.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='17554'/>
+        <property name='download.size' value='17554'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.tasks.activity.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.tasks.activity.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.cheatsheets' version='3.8.600.v20250509-1307'>
+      <properties size='2'>
+        <property name='artifact.size' value='485710'/>
+        <property name='download.size' value='485710'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.cheatsheets_3.8.600.v20250509-1307.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.cheatsheets_3.8.600.v20250509-1307.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.views.log' version='1.4.800.v20250426-1716'>
+      <properties size='2'>
+        <property name='artifact.size' value='235180'/>
+        <property name='download.size' value='235180'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.views.log_1.4.800.v20250426-1716.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.views.log_1.4.800.v20250426-1716.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.css' version='1.19.0.v20250506-1400'>
+      <properties size='2'>
+        <property name='artifact.size' value='366169'/>
+        <property name='download.size' value='366169'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.apache.batik.css_1.19.0.v20250506-1400.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.apache.batik.css_1.19.0.v20250506-1400.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.workbench.addons.swt' version='1.5.700.v20250422-1254'>
+      <properties size='2'>
+        <property name='artifact.size' value='131945'/>
+        <property name='download.size' value='131945'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.e4.ui.workbench.addons.swt_1.5.700.v20250422-1254.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.e4.ui.workbench.addons.swt_1.5.700.v20250422-1254.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.jgit.http.apache' version='7.3.0.202506031305-r'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.jgit.http.apache_7.3.0.202506031305-r/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.jgit.http.apache_7.3.0.202506031305-r'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='javax.annotation' version='1.3.5.v20200909-1856'>
+      <properties size='2'>
+        <property name='artifact.size' value='47385'/>
+        <property name='download.size' value='47385'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/javax.annotation_1.3.5.v20200909-1856.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\javax.annotation_1.3.5.v20200909-1856.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.equinox.p2.extras.feature' version='1.4.2800.v20250521-0415'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.equinox.p2.extras.feature_1.4.2800.v20250521-0415/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.equinox.p2.extras.feature_1.4.2800.v20250521-0415'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.mylyn.github.feature' version='6.8.0.v20250326-1000'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.mylyn.github.feature_6.8.0.v20250326-1000/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.mylyn.github.feature_6.8.0.v20250326-1000'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.core.di' version='1.9.600.v20250501-1140'>
+      <properties size='2'>
+        <property name='artifact.size' value='65879'/>
+        <property name='download.size' value='65879'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.e4.core.di_1.9.600.v20250501-1140.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.e4.core.di_1.9.600.v20250501-1140.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.compare.core' version='3.8.700.v20250120-0641'>
+      <properties size='2'>
+        <property name='artifact.size' value='72889'/>
+        <property name='download.size' value='72889'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.compare.core_3.8.700.v20250120-0641.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.compare.core_3.8.700.v20250120-0641.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.constants' version='1.19.0.v20250506-1400'>
+      <properties size='2'>
+        <property name='artifact.size' value='18353'/>
+        <property name='download.size' value='18353'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.apache.batik.constants_1.19.0.v20250506-1400.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.apache.batik.constants_1.19.0.v20250506-1400.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.wildwebdeveloper.embedder.node.feature' version='1.2.1.202501211751'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.wildwebdeveloper.embedder.node.feature_1.2.1.202501211751/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.wildwebdeveloper.embedder.node.feature_1.2.1.202501211751'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.http.jetty' version='3.9.400.v20250518-0608'>
+      <properties size='2'>
+        <property name='artifact.size' value='31469'/>
+        <property name='download.size' value='31469'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.http.jetty_3.9.400.v20250518-0608.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.http.jetty_3.9.400.v20250518-0608.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.egit' version='7.3.0.202506031305-r'>
+      <properties size='2'>
+        <property name='artifact.size' value='15117'/>
+        <property name='download.size' value='15117'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.egit_7.3.0.202506031305-r.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.egit_7.3.0.202506031305-r.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.mylyn.wikitext.feature' version='4.7.0.v20250513-1805'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.mylyn.wikitext.feature_4.7.0.v20250513-1805/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.mylyn.wikitext.feature_4.7.0.v20250513-1805'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.jobs' version='3.15.600.v20250513-1234'>
+      <properties size='2'>
+        <property name='artifact.size' value='120409'/>
+        <property name='download.size' value='120409'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.core.jobs_3.15.600.v20250513-1234.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.core.jobs_3.15.600.v20250513-1234.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.simpleconfigurator' version='1.5.500.v20250306-1127'>
+      <properties size='2'>
+        <property name='artifact.size' value='56693'/>
+        <property name='download.size' value='56693'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.simpleconfigurator_1.5.500.v20250306-1127.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.simpleconfigurator_1.5.500.v20250306-1127.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.html' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='50495'/>
+        <property name='download.size' value='50495'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.html_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.html_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.databinding' version='1.13.500.v20250409-0730'>
+      <properties size='2'>
+        <property name='artifact.size' value='296551'/>
+        <property name='download.size' value='296551'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.core.databinding_1.13.500.v20250409-0730.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.core.databinding_1.13.500.v20250409-0730.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.lemminx.uber-jar' version='0.31.0'>
+      <properties size='2'>
+        <property name='artifact.size' value='8766527'/>
+        <property name='download.size' value='8766527'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.lemminx.uber-jar_0.31.0.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.lemminx.uber-jar_0.31.0.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.asciidoc.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='14010'/>
+        <property name='download.size' value='14010'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.asciidoc.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.asciidoc.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.ecf.filetransfer.httpclient5.feature' version='1.2.0.v20250501-1000'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.ecf.filetransfer.httpclient5.feature_1.2.0.v20250501-1000/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.ecf.filetransfer.httpclient5.feature_1.2.0.v20250501-1000'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.jgit' version='7.3.0.202506031305-r'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.jgit_7.3.0.202506031305-r/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.jgit_7.3.0.202506031305-r'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.net' version='1.5.400.v20240413-1529'>
+      <properties size='2'>
+        <property name='artifact.size' value='48903'/>
+        <property name='download.size' value='48903'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.net_1.5.400.v20240413-1529.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.net_1.5.400.v20240413-1529.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.textile' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='91346'/>
+        <property name='download.size' value='91346'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.textile_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.textile_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.help.webapp' version='3.12.100.v20250416-0759'>
+      <properties size='2'>
+        <property name='artifact.size' value='768368'/>
+        <property name='download.size' value='768368'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.help.webapp_3.12.100.v20250416-0759.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.help.webapp_3.12.100.v20250416-0759.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.artifact.repository' version='1.5.700.v20250515-0511'>
+      <properties size='2'>
+        <property name='artifact.size' value='186480'/>
+        <property name='download.size' value='186480'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.artifact.repository_1.5.700.v20250515-0511.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.artifact.repository_1.5.700.v20250515-0511.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.mylyn.tasks.feature' version='4.7.0.v20250521-0822'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.mylyn.tasks.feature_4.7.0.v20250521-0822/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.mylyn.tasks.feature_4.7.0.v20250521-0822'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.workbench.swt' version='0.17.800.v20250422-1254'>
+      <properties size='2'>
+        <property name='artifact.size' value='164105'/>
+        <property name='download.size' value='164105'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.e4.ui.workbench.swt_0.17.800.v20250422-1254.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.e4.ui.workbench.swt_0.17.800.v20250422-1254.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.oomph.setup' version='1.36.0.v20250521-1019'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.oomph.setup_1.36.0.v20250521-1019/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.oomph.setup_1.36.0.v20250521-1019'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.tasks.activity.core' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='24041'/>
+        <property name='download.size' value='24041'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.tasks.activity.core_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.tasks.activity.core_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wildwebdeveloper' version='1.2.6.202502071606'>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.wildwebdeveloper_1.2.6.202502071606/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.wildwebdeveloper_1.2.6.202502071606'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.update.configurator' version='3.5.700.v20250512-0645'>
+      <properties size='2'>
+        <property name='artifact.size' value='103826'/>
+        <property name='download.size' value='103826'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.update.configurator_3.5.700.v20250512-0645.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.update.configurator_3.5.700.v20250512-0645.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.mylyn.jenkins.feature' version='4.7.0.v20250326-1000'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.mylyn.jenkins.feature_4.7.0.v20250326-1000/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.mylyn.jenkins.feature_4.7.0.v20250326-1000'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.wildwebdeveloper.xml.feature' version='1.3.7.202501161210'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.wildwebdeveloper.xml.feature_1.3.7.202501161210/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.wildwebdeveloper.xml.feature_1.3.7.202501161210'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.ecf.core.feature' version='1.7.0.v20250304-2338'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.ecf.core.feature_1.7.0.v20250304-2338/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.ecf.core.feature_1.7.0.v20250304-2338'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.http.registry' version='1.4.300.v20250518-0606'>
+      <properties size='2'>
+        <property name='artifact.size' value='52591'/>
+        <property name='download.size' value='52591'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.http.registry_1.4.300.v20250518-0606.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.http.registry_1.4.300.v20250518-0606.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.oomph.p2' version='1.33.0.v20250411-1221'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.oomph.p2_1.33.0.v20250411-1221/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.oomph.p2_1.33.0.v20250411-1221'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.nebula.widgets.cdatetime' version='1.5.0.202402091246'>
+      <properties size='2'>
+        <property name='artifact.size' value='114536'/>
+        <property name='download.size' value='114536'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.nebula.widgets.cdatetime_1.5.0.202402091246.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.nebula.widgets.cdatetime_1.5.0.202402091246.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.repository' version='2.9.400.v20250519-0535'>
+      <properties size='2'>
+        <property name='artifact.size' value='196824'/>
+        <property name='download.size' value='196824'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.repository_2.9.400.v20250519-0535.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.repository_2.9.400.v20250519-0535.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.epp.package.jee.feature' version='4.36.0.20250605-1300'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.epp.package.jee.feature_4.36.0.20250605-1300/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.epp.package.jee.feature_4.36.0.20250605-1300'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='387220'/>
+        <property name='download.size' value='387220'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.jenkins.core' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='132495'/>
+        <property name='download.size' value='132495'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.jenkins.core_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.jenkins.core_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.asciidoc' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='111097'/>
+        <property name='download.size' value='111097'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.asciidoc_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.asciidoc_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.equinox.p2.core.feature' version='1.7.600.v20250521-0415'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.equinox.p2.core.feature_1.7.600.v20250521-0415/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.equinox.p2.core.feature_1.7.600.v20250521-0415'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.tasks.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='50099'/>
+        <property name='download.size' value='50099'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.tasks.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.tasks.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.app' version='1.7.400.v20250515-0510'>
+      <properties size='2'>
+        <property name='artifact.size' value='95856'/>
+        <property name='download.size' value='95856'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.app_1.7.400.v20250515-0510.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.app_1.7.400.v20250515-0510.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.ui.importexport' version='1.4.700.v20250520-0546'>
+      <properties size='2'>
+        <property name='artifact.size' value='148820'/>
+        <property name='download.size' value='148820'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.ui.importexport_1.4.700.v20250520-0546.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.ui.importexport_1.4.700.v20250520-0546.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.contenttype' version='3.9.600.v20241001-1711'>
+      <properties size='2'>
+        <property name='artifact.size' value='107445'/>
+        <property name='download.size' value='107445'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.core.contenttype_3.9.600.v20241001-1711.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.core.contenttype_3.9.600.v20241001-1711.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.context.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='34035'/>
+        <property name='download.size' value='34035'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.context.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.context.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.intro.quicklinks' version='1.2.400.v20240414-1916'>
+      <properties size='2'>
+        <property name='artifact.size' value='26434'/>
+        <property name='download.size' value='26434'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.intro.quicklinks_1.2.400.v20240414-1916.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.intro.quicklinks_1.2.400.v20240414-1916.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jgit.archive' version='7.3.0.202506031305-r'>
+      <properties size='2'>
+        <property name='artifact.size' value='30599'/>
+        <property name='download.size' value='30599'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.jgit.archive_7.3.0.202506031305-r.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.jgit.archive_7.3.0.202506031305-r.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.net' version='1.5.700.v20250313-0656'>
+      <properties size='2'>
+        <property name='artifact.size' value='77928'/>
+        <property name='download.size' value='77928'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.core.net_1.5.700.v20250313-0656.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.core.net_1.5.700.v20250313-0656.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.http.servlet' version='1.8.400.v20250317-0606'>
+      <properties size='2'>
+        <property name='artifact.size' value='240306'/>
+        <property name='download.size' value='240306'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.http.servlet_1.8.400.v20250317-0606.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.http.servlet_1.8.400.v20250317-0606.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jface' version='3.37.0.v20250522-1428'>
+      <properties size='2'>
+        <property name='artifact.size' value='1259961'/>
+        <property name='download.size' value='1259961'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.jface_3.37.0.v20250522-1428.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.jface_3.37.0.v20250522-1428.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jgit.gpg.bc' version='7.3.0.202506031305-r'>
+      <properties size='2'>
+        <property name='artifact.size' value='52698'/>
+        <property name='download.size' value='52698'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.jgit.gpg.bc_7.3.0.202506031305-r.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.jgit.gpg.bc_7.3.0.202506031305-r.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.egit' version='7.3.0.202506031305-r'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.egit_7.3.0.202506031305-r/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.egit_7.3.0.202506031305-r'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.commons.commons-codec' version='1.16.0'>
+      <properties size='2'>
+        <property name='artifact.size' value='360738'/>
+        <property name='download.size' value='360738'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.apache.commons.commons-codec_1.16.0.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.apache.commons.commons-codec_1.16.0.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.console' version='1.4.1000.v20250518-0610'>
+      <properties size='2'>
+        <property name='artifact.size' value='141851'/>
+        <property name='download.size' value='141851'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.console_1.4.1000.v20250518-0610.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.console_1.4.1000.v20250518-0610.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.common' version='3.20.100.v20250506-0427'>
+      <properties size='2'>
+        <property name='artifact.size' value='164778'/>
+        <property name='download.size' value='164778'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.common_3.20.100.v20250506-0427.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.common_3.20.100.v20250506-0427.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.tasks.core' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='484508'/>
+        <property name='download.size' value='484508'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.tasks.core_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.tasks.core_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.github.ui' version='6.8.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='235656'/>
+        <property name='download.size' value='235656'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.github.ui_6.8.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.github.ui_6.8.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jface.text' version='3.28.0.v20250520-1938'>
+      <properties size='2'>
+        <property name='artifact.size' value='1084778'/>
+        <property name='download.size' value='1084778'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.jface.text_3.28.0.v20250520-1938.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.jface.text_3.28.0.v20250520-1938.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.editors' version='3.20.0.v20250514-1719'>
+      <properties size='2'>
+        <property name='artifact.size' value='699046'/>
+        <property name='download.size' value='699046'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.editors_3.20.0.v20250514-1719.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.editors_3.20.0.v20250514-1719.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.director' version='2.6.700.v20250513-1040'>
+      <properties size='2'>
+        <property name='artifact.size' value='117682'/>
+        <property name='download.size' value='117682'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.director_2.6.700.v20250513-1040.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.director_2.6.700.v20250513-1040.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jsch.ui' version='1.5.700.v20250504-2222'>
+      <properties size='2'>
+        <property name='artifact.size' value='100895'/>
+        <property name='download.size' value='100895'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.jsch.ui_1.5.700.v20250504-2222.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.jsch.ui_1.5.700.v20250504-2222.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jsch.core' version='1.5.600.v20250513-1235'>
+      <properties size='2'>
+        <property name='artifact.size' value='46039'/>
+        <property name='download.size' value='46039'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.jsch.core_1.5.600.v20250513-1235.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.jsch.core_1.5.600.v20250513-1235.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.workbench.texteditor' version='3.19.200.v20250514-1719'>
+      <properties size='2'>
+        <property name='artifact.size' value='870499'/>
+        <property name='download.size' value='870499'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.workbench.texteditor_3.19.200.v20250514-1719.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.workbench.texteditor_3.19.200.v20250514-1719.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.commons.activity.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='37967'/>
+        <property name='download.size' value='37967'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.commons.activity.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.commons.activity.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wildwebdeveloper.xml' version='1.3.7.202501161210'>
+      <properties size='2'>
+        <property name='artifact.size' value='78393'/>
+        <property name='download.size' value='78393'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.wildwebdeveloper.xml_1.3.7.202501161210.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.wildwebdeveloper.xml_1.3.7.202501161210.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.jsp.jasper.registry' version='1.3.200.v20250519-0534'>
+      <properties size='2'>
+        <property name='artifact.size' value='16142'/>
+        <property name='download.size' value='16142'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.jsp.jasper.registry_1.3.200.v20250519-0534.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.jsp.jasper.registry_1.3.200.v20250519-0534.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.commons.commons-logging' version='1.3.5'>
+      <properties size='2'>
+        <property name='artifact.size' value='73737'/>
+        <property name='download.size' value='73737'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.apache.commons.commons-logging_1.3.5.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.apache.commons.commons-logging_1.3.5.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.mylyn.jdt.feature' version='4.7.0.v20250326-1000'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.mylyn.jdt.feature_4.7.0.v20250326-1000/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.mylyn.jdt.feature_4.7.0.v20250326-1000'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.markdown.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='13566'/>
+        <property name='download.size' value='13566'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.markdown.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.markdown.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.mylyn.pde.feature' version='4.7.0.v20250326-1000'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.mylyn.pde.feature_4.7.0.v20250326-1000/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.mylyn.pde.feature_4.7.0.v20250326-1000'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.rcp' version='4.36.0.v20250528-1830'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.rcp_4.36.0.v20250528-1830/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.rcp_4.36.0.v20250528-1830'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.tracwiki.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='14005'/>
+        <property name='download.size' value='14005'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.tracwiki.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.tracwiki.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.runtime' version='3.33.100.v20250516-0931'>
+      <properties size='2'>
+        <property name='artifact.size' value='83264'/>
+        <property name='download.size' value='83264'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.core.runtime_3.33.100.v20250516-0931.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.core.runtime_3.33.100.v20250516-0931.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.osgi' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='17233'/>
+        <property name='download.size' value='17233'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.osgi_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.osgi_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ant.core' version='3.7.600.v20241215-2025'>
+      <properties size='2'>
+        <property name='artifact.size' value='112479'/>
+        <property name='download.size' value='112479'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ant.core_3.7.600.v20241215-2025.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ant.core_3.7.600.v20241215-2025.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.wildwebdeveloper.feature' version='1.3.10.202502071606'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.wildwebdeveloper.feature_1.3.10.202502071606/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.wildwebdeveloper.feature_1.3.10.202502071606'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.browser' version='3.8.500.v20250514-1719'>
+      <properties size='2'>
+        <property name='artifact.size' value='267035'/>
+        <property name='download.size' value='267035'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.browser_3.8.500.v20250514-1719.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.browser_3.8.500.v20250514-1719.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.debug.ui' version='3.18.800.v20250514-1721'>
+      <properties size='2'>
+        <property name='artifact.size' value='3593007'/>
+        <property name='download.size' value='3593007'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.debug.ui_3.18.800.v20250514-1721.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.debug.ui_3.18.800.v20250514-1721.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.operations' version='2.7.600.v20250307-1441'>
+      <properties size='2'>
+        <property name='artifact.size' value='83512'/>
+        <property name='download.size' value='83512'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.operations_2.7.600.v20250307-1441.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.operations_2.7.600.v20250307-1441.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.swt' version='3.130.0.v20250528-1759'>
+      <properties size='2'>
+        <property name='artifact.size' value='20290'/>
+        <property name='download.size' value='20290'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.swt_3.130.0.v20250528-1759.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.swt_3.130.0.v20250528-1759.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jgit.http.apache' version='7.3.0.202506031305-r'>
+      <properties size='2'>
+        <property name='artifact.size' value='29597'/>
+        <property name='download.size' value='29597'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.jgit.http.apache_7.3.0.202506031305-r.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.jgit.http.apache_7.3.0.202506031305-r.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.mylyn.reviews.feature' version='4.7.0.v20250326-1000'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.mylyn.reviews.feature_4.7.0.v20250326-1000/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.mylyn.reviews.feature_4.7.0.v20250326-1000'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.mylyn.commons.activity.feature' version='4.7.0.v20250326-1000'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.mylyn.commons.activity.feature_4.7.0.v20250326-1000/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.mylyn.commons.activity.feature_4.7.0.v20250326-1000'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.twiki.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='13866'/>
+        <property name='download.size' value='13866'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.twiki.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.twiki.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.resources.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='69581'/>
+        <property name='download.size' value='69581'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.resources.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.resources.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.confluence.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='15319'/>
+        <property name='download.size' value='15319'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.confluence.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.confluence.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.egit.core' version='7.3.0.202506031305-r'>
+      <properties size='2'>
+        <property name='artifact.size' value='661132'/>
+        <property name='download.size' value='661132'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.egit.core_7.3.0.202506031305-r.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.egit.core_7.3.0.202506031305-r.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.xmlgraphics' version='2.11.0.v20250506-1400'>
+      <properties size='2'>
+        <property name='artifact.size' value='739567'/>
+        <property name='download.size' value='739567'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.apache.xmlgraphics_2.11.0.v20250506-1400.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.apache.xmlgraphics_2.11.0.v20250506-1400.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.git.core' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='25987'/>
+        <property name='download.size' value='25987'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.git.core_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.git.core_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.help' version='3.10.500.v20250423-1201'>
+      <properties size='2'>
+        <property name='artifact.size' value='284464'/>
+        <property name='download.size' value='284464'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.help_3.10.500.v20250423-1201.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.help_3.10.500.v20250423-1201.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.bindings' version='0.14.600.v20250331-1050'>
+      <properties size='2'>
+        <property name='artifact.size' value='52670'/>
+        <property name='download.size' value='52670'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.e4.ui.bindings_0.14.600.v20250331-1050.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.e4.ui.bindings_0.14.600.v20250331-1050.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.textile.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='15904'/>
+        <property name='download.size' value='15904'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.textile.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.textile.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.swt.win32.win32.x86_64' version='3.130.0.v20250528-1759'>
+      <properties size='2'>
+        <property name='artifact.size' value='2938381'/>
+        <property name='download.size' value='2938381'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.swt.win32.win32.x86_64_3.130.0.v20250528-1759.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.swt.win32.win32.x86_64_3.130.0.v20250528-1759.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.externaltools' version='1.3.400.v20240413-1529'>
+      <properties size='2'>
+        <property name='artifact.size' value='43844'/>
+        <property name='download.size' value='43844'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.core.externaltools_1.3.400.v20240413-1529.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.core.externaltools_1.3.400.v20240413-1529.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.ui' version='2.8.800.v20250513-0911'>
+      <properties size='2'>
+        <property name='artifact.size' value='834272'/>
+        <property name='download.size' value='834272'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.ui_2.8.800.v20250513-0911.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.ui_2.8.800.v20250513-0911.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.concurrent' version='1.3.300.v20250516-0535'>
+      <properties size='2'>
+        <property name='artifact.size' value='30426'/>
+        <property name='download.size' value='30426'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.concurrent_1.3.300.v20250516-0535.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.concurrent_1.3.300.v20250516-0535.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.workbench.renderers.swt' version='0.16.800.v20250519-1609'>
+      <properties size='2'>
+        <property name='artifact.size' value='272832'/>
+        <property name='download.size' value='272832'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.e4.ui.workbench.renderers.swt_0.16.800.v20250519-1609.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.e4.ui.workbench.renderers.swt_0.16.800.v20250519-1609.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.metadata.repository' version='1.5.600.v20250517-0340'>
+      <properties size='2'>
+        <property name='artifact.size' value='145179'/>
+        <property name='download.size' value='145179'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.metadata.repository_1.5.600.v20250517-0340.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.metadata.repository_1.5.600.v20250517-0340.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.github.core' version='6.8.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='79980'/>
+        <property name='download.size' value='79980'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.github.core_6.8.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.github.core_6.8.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.twiki' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='49580'/>
+        <property name='download.size' value='49580'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.twiki_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.twiki_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.search' version='3.17.200.v20250427-1424'>
+      <properties size='2'>
+        <property name='artifact.size' value='561545'/>
+        <property name='download.size' value='561545'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.search_3.17.200.v20250427-1424.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.search_3.17.200.v20250427-1424.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.context.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='169816'/>
+        <property name='download.size' value='169816'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.context.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.context.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.tasks.search' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='71842'/>
+        <property name='download.size' value='71842'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.tasks.search_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.tasks.search_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.help.ui' version='4.8.100.v20250514-0729'>
+      <properties size='2'>
+        <property name='artifact.size' value='671237'/>
+        <property name='download.size' value='671237'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.help.ui_4.8.100.v20250514-0729.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.help.ui_4.8.100.v20250514-0729.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.osgi' version='3.23.100.v20250514-1759'>
+      <properties size='2'>
+        <property name='artifact.size' value='1567821'/>
+        <property name='download.size' value='1567821'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.osgi_3.23.100.v20250514-1759.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.osgi_3.23.100.v20250514-1759.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.views' version='3.12.600.v20250426-1716'>
+      <properties size='2'>
+        <property name='artifact.size' value='126678'/>
+        <property name='download.size' value='126678'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.views_3.12.600.v20250426-1716.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.views_3.12.600.v20250426-1716.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.publisher' version='1.9.500.v20250518-0605'>
+      <properties size='2'>
+        <property name='artifact.size' value='109538'/>
+        <property name='download.size' value='109538'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.publisher_1.9.500.v20250518-0605.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.publisher_1.9.500.v20250518-0605.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.bidi' version='1.5.300.v20250515-0503'>
+      <properties size='2'>
+        <property name='artifact.size' value='55785'/>
+        <property name='download.size' value='55785'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.bidi_1.5.300.v20250515-0503.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.bidi_1.5.300.v20250515-0503.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jgit.ssh.apache.agent' version='7.3.0.202506031305-r'>
+      <properties size='2'>
+        <property name='artifact.size' value='42516'/>
+        <property name='download.size' value='42516'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.jgit.ssh.apache.agent_7.3.0.202506031305-r.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.jgit.ssh.apache.agent_7.3.0.202506031305-r.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.pde.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='71776'/>
+        <property name='download.size' value='71776'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.pde.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.pde.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.tm.terminal.feature' version='12.1.0.202505062016'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.tm.terminal.feature_12.1.0.202505062016/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.tm.terminal.feature_12.1.0.202505062016'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui' version='3.207.200.v20250519-1609'>
+      <properties size='2'>
+        <property name='artifact.size' value='855272'/>
+        <property name='download.size' value='855272'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui_3.207.200.v20250519-1609.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui_3.207.200.v20250519-1609.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jgit.ssh.apache' version='7.3.0.202506031305-r'>
+      <properties size='2'>
+        <property name='artifact.size' value='302725'/>
+        <property name='download.size' value='302725'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.jgit.ssh.apache_7.3.0.202506031305-r.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.jgit.ssh.apache_7.3.0.202506031305-r.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.ant' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='49128'/>
+        <property name='download.size' value='49128'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.ant_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.ant_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.security' version='1.4.600.v20250521-0413'>
+      <properties size='2'>
+        <property name='artifact.size' value='120614'/>
+        <property name='download.size' value='120614'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.security_1.4.600.v20250521-0413.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.security_1.4.600.v20250521-0413.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.context.tasks.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='109368'/>
+        <property name='download.size' value='109368'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.context.tasks.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.context.tasks.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.team.ui' version='3.11.100.v20250509-1307'>
+      <properties size='2'>
+        <property name='artifact.size' value='1869413'/>
+        <property name='download.size' value='1869413'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.team.ui_3.11.100.v20250509-1307.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.team.ui_3.11.100.v20250509-1307.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wildwebdeveloper.embedder.node.win32.x86_64' version='1.1.5.202501211751'>
+      <properties size='2'>
+        <property name='artifact.size' value='33701701'/>
+        <property name='download.size' value='33701701'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.wildwebdeveloper.embedder.node.win32.x86_64_1.1.5.202501211751.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.wildwebdeveloper.embedder.node.win32.x86_64_1.1.5.202501211751.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.core.di.extensions.supplier' version='0.17.800.v20250331-0742'>
+      <properties size='2'>
+        <property name='artifact.size' value='43983'/>
+        <property name='download.size' value='43983'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.e4.core.di.extensions.supplier_0.17.800.v20250331-0742.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.e4.core.di.extensions.supplier_0.17.800.v20250331-0742.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.egit.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='28035'/>
+        <property name='download.size' value='28035'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.egit.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.egit.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.intro' version='3.7.600.v20250519-1907'>
+      <properties size='2'>
+        <property name='artifact.size' value='405512'/>
+        <property name='download.size' value='405512'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.intro_3.7.600.v20250519-1907.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.intro_3.7.600.v20250519-1907.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.commonmark.ext-gfm-tables' version='0.25.0'>
+      <properties size='2'>
+        <property name='artifact.size' value='24295'/>
+        <property name='download.size' value='24295'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.commonmark.ext-gfm-tables_0.25.0.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.commonmark.ext-gfm-tables_0.25.0.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.ide.ant' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='30556'/>
+        <property name='download.size' value='30556'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.ide.ant_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.ide.ant_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.rcp' version='4.36.0.v20250528-1830'>
+      <properties size='2'>
+        <property name='artifact.size' value='14627'/>
+        <property name='download.size' value='14627'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.rcp_4.36.0.v20250528-1830.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.rcp_4.36.0.v20250528-1830.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.extensionlocation' version='1.5.600.v20250517-0341'>
+      <properties size='2'>
+        <property name='artifact.size' value='40098'/>
+        <property name='download.size' value='40098'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.extensionlocation_1.5.600.v20250517-0341.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.extensionlocation_1.5.600.v20250517-0341.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.jenkins.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='25035'/>
+        <property name='download.size' value='25035'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.jenkins.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.jenkins.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.epp.package.common.feature' version='4.36.0.20250605-1300'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.epp.package.common.feature_4.36.0.20250605-1300/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.epp.package.common.feature_4.36.0.20250605-1300'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.compare' version='3.11.400.v20250513-1235'>
+      <properties size='2'>
+        <property name='artifact.size' value='952778'/>
+        <property name='download.size' value='952778'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.compare_3.11.400.v20250513-1235.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.compare_3.11.400.v20250513-1235.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.reviews.edit' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='99995'/>
+        <property name='download.size' value='99995'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.reviews.edit_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.reviews.edit_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.tasks.index.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='32339'/>
+        <property name='download.size' value='32339'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.tasks.index.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.tasks.index.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.e4.rcp' version='4.36.0.v20250528-1759'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.e4.rcp_4.36.0.v20250528-1759/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.e4.rcp_4.36.0.v20250528-1759'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.reconciler.dropins' version='1.5.600.v20250518-0617'>
+      <properties size='2'>
+        <property name='artifact.size' value='54969'/>
+        <property name='download.size' value='54969'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.reconciler.dropins_1.5.600.v20250518-0617.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.reconciler.dropins_1.5.600.v20250518-0617.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.updatechecker' version='1.4.500.v20250307-0711'>
+      <properties size='2'>
+        <property name='artifact.size' value='22829'/>
+        <property name='download.size' value='22829'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.updatechecker_1.4.500.v20250307-0711.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.updatechecker_1.4.500.v20250307-0711.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.directorywatcher' version='1.4.600.v20250516-0531'>
+      <properties size='2'>
+        <property name='artifact.size' value='36039'/>
+        <property name='download.size' value='36039'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.directorywatcher_1.4.600.v20250516-0531.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.directorywatcher_1.4.600.v20250516-0531.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.touchpoint.eclipse' version='2.4.500.v20250317-0609'>
+      <properties size='2'>
+        <property name='artifact.size' value='141460'/>
+        <property name='download.size' value='141460'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.touchpoint.eclipse_2.4.500.v20250317-0609.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.touchpoint.eclipse_2.4.500.v20250317-0609.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.workbench' version='3.135.100.v20250517-0909'>
+      <properties size='2'>
+        <property name='artifact.size' value='3698107'/>
+        <property name='download.size' value='3698107'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.workbench_3.135.100.v20250517-0909.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.workbench_3.135.100.v20250517-0909.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.i18n' version='1.19.0.v20250506-1400'>
+      <properties size='2'>
+        <property name='artifact.size' value='21666'/>
+        <property name='download.size' value='21666'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.apache.batik.i18n_1.19.0.v20250506-1400.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.apache.batik.i18n_1.19.0.v20250506-1400.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.externaltools' version='3.6.600.v20250424-1838'>
+      <properties size='2'>
+        <property name='artifact.size' value='168958'/>
+        <property name='download.size' value='168958'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.externaltools_3.6.600.v20250424-1838.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.externaltools_3.6.600.v20250424-1838.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.publisher.eclipse' version='1.6.500.v20250518-0608'>
+      <properties size='2'>
+        <property name='artifact.size' value='332195'/>
+        <property name='download.size' value='332195'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.publisher.eclipse_1.6.500.v20250518-0608.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.publisher.eclipse_1.6.500.v20250518-0608.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.tasks.index.core' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='37328'/>
+        <property name='download.size' value='37328'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.tasks.index.core_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.tasks.index.core_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.java.tasks' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='26256'/>
+        <property name='download.size' value='26256'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.java.tasks_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.java.tasks_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.tasks.ui' version='4.7.0.v20250521-0822'>
+      <properties size='2'>
+        <property name='artifact.size' value='2122584'/>
+        <property name='download.size' value='2122584'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.tasks.ui_4.7.0.v20250521-0822.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.tasks.ui_4.7.0.v20250521-0822.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.help.base' version='4.5.100.v20250528-1830'>
+      <properties size='2'>
+        <property name='artifact.size' value='454827'/>
+        <property name='download.size' value='454827'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.help.base_4.5.100.v20250528-1830.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.help.base_4.5.100.v20250528-1830.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.reviews.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='314631'/>
+        <property name='download.size' value='314631'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.reviews.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.reviews.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.preferences' version='3.11.400.v20250520-0549'>
+      <properties size='2'>
+        <property name='artifact.size' value='129824'/>
+        <property name='download.size' value='129824'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.preferences_3.11.400.v20250520-0549.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.preferences_3.11.400.v20250520-0549.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.epp.package.common' version='4.36.0.20250605-1300'>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.epp.package.common_4.36.0.20250605-1300/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.epp.package.common_4.36.0.20250605-1300'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.team.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='137876'/>
+        <property name='download.size' value='137876'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.team.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.team.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.mylyn.context.feature' version='4.7.0.v20250326-1000'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.mylyn.context.feature_4.7.0.v20250326-1000/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.mylyn.context.feature_4.7.0.v20250326-1000'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.util' version='1.19.0.v20250506-1400'>
+      <properties size='2'>
+        <property name='artifact.size' value='145944'/>
+        <property name='download.size' value='145944'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.apache.batik.util_1.19.0.v20250506-1400.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.apache.batik.util_1.19.0.v20250506-1400.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.debug.ui.launchview' version='1.1.800.v20250514-1721'>
+      <properties size='2'>
+        <property name='artifact.size' value='132218'/>
+        <property name='download.size' value='132218'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.debug.ui.launchview_1.1.800.v20250514-1721.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.debug.ui.launchview_1.1.800.v20250514-1721.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.help.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='1276460'/>
+        <property name='download.size' value='1276460'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.help.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.help.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.mylyn.egit.feature' version='4.7.0.v20250326-1000'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.mylyn.egit.feature_4.7.0.v20250326-1000/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.mylyn.egit.feature_4.7.0.v20250326-1000'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.team.core' version='3.10.700.v20250313-0656'>
+      <properties size='2'>
+        <property name='artifact.size' value='417225'/>
+        <property name='download.size' value='417225'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.team.core_3.10.700.v20250313-0656.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.team.core_3.10.700.v20250313-0656.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.team.genericeditor.diff.extension' version='1.2.400.v20240413-1529'>
+      <properties size='2'>
+        <property name='artifact.size' value='18573'/>
+        <property name='download.size' value='18573'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.team.genericeditor.diff.extension_1.2.400.v20240413-1529.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.team.genericeditor.diff.extension_1.2.400.v20240413-1529.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.context.core' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='136873'/>
+        <property name='download.size' value='136873'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.context.core_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.context.core_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.intro.universal' version='3.5.500.v20250514-1721'>
+      <properties size='2'>
+        <property name='artifact.size' value='2345505'/>
+        <property name='download.size' value='2345505'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.intro.universal_3.5.500.v20250514-1721.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.intro.universal_3.5.500.v20250514-1721.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.oomph.p2.ui' version='1.23.0.v20241013-1114'>
+      <properties size='2'>
+        <property name='artifact.size' value='395200'/>
+        <property name='download.size' value='395200'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.oomph.p2.ui_1.23.0.v20241013-1114.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.oomph.p2.ui_1.23.0.v20241013-1114.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.mediawiki' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='82253'/>
+        <property name='download.size' value='82253'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.mediawiki_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.mediawiki_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.tracwiki' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='66728'/>
+        <property name='download.size' value='66728'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.tracwiki_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.tracwiki_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.confluence' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='93844'/>
+        <property name='download.size' value='93844'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.confluence_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.confluence_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.mediawiki.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='15054'/>
+        <property name='download.size' value='15054'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.mediawiki.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.mediawiki.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.oomph.setup.core' version='1.34.0.v20250521-1019'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.oomph.setup.core_1.34.0.v20250521-1019/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.oomph.setup.core_1.34.0.v20250521-1019'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.google.javascript' version='0.0.20250407.v20250416-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='14765335'/>
+        <property name='download.size' value='14765335'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/com.google.javascript_0.0.20250407.v20250416-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\com.google.javascript_0.0.20250407.v20250416-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.director.app' version='1.3.700.v20250513-0835'>
+      <properties size='2'>
+        <property name='artifact.size' value='73252'/>
+        <property name='download.size' value='73252'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.director.app_1.3.700.v20250513-0835.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.director.app_1.3.700.v20250513-0835.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.ecf.filetransfer.httpclientjava.feature' version='2.1.0.v20250108-1923'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.ecf.filetransfer.httpclientjava.feature_2.1.0.v20250108-1923/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.ecf.filetransfer.httpclientjava.feature_2.1.0.v20250108-1923'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.ui' version='4.7.0.v20250513-1805'>
+      <properties size='2'>
+        <property name='artifact.size' value='464438'/>
+        <property name='download.size' value='464438'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.ui_4.7.0.v20250513-1805.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.ui_4.7.0.v20250513-1805.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.httpcomponents.client5.httpclient5' version='5.4.4.v20250501-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='979565'/>
+        <property name='download.size' value='979565'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.apache.httpcomponents.client5.httpclient5_5.4.4.v20250501-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.apache.httpcomponents.client5.httpclient5_5.4.4.v20250501-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.mylyn.builds.feature' version='4.7.0.v20250326-1000'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.mylyn.builds.feature_4.7.0.v20250326-1000/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.mylyn.builds.feature_4.7.0.v20250326-1000'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.repository.tools' version='2.4.700.v20250518-0616'>
+      <properties size='2'>
+        <property name='artifact.size' value='269106'/>
+        <property name='download.size' value='269106'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.repository.tools_2.4.700.v20250518-0616.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.repository.tools_2.4.700.v20250518-0616.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.github.doc' version='6.8.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='242235'/>
+        <property name='download.size' value='242235'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.github.doc_6.8.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.github.doc_6.8.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.platform.doc.user' version='4.36.0.v20250522-0533'>
+      <properties size='2'>
+        <property name='artifact.size' value='4372555'/>
+        <property name='download.size' value='4372555'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.platform.doc.user_4.36.0.v20250522-0533.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.platform.doc.user_4.36.0.v20250522-0533.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.mylyn.team.feature' version='4.7.0.v20250326-1000'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.mylyn.team.feature_4.7.0.v20250326-1000/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.mylyn.team.feature_4.7.0.v20250326-1000'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jgit' version='7.3.0.202506031305-r'>
+      <properties size='2'>
+        <property name='artifact.size' value='3300314'/>
+        <property name='download.size' value='3300314'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.jgit_7.3.0.202506031305-r.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.jgit_7.3.0.202506031305-r.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.swt.svg' version='3.130.0.v20250501-0805'>
+      <properties size='2'>
+        <property name='artifact.size' value='15497'/>
+        <property name='download.size' value='15497'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.swt.svg_3.130.0.v20250501-0805.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.swt.svg_3.130.0.v20250501-0805.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.forms' version='3.13.500.v20250519-0741'>
+      <properties size='2'>
+        <property name='artifact.size' value='363096'/>
+        <property name='download.size' value='363096'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.forms_3.13.500.v20250519-0741.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.forms_3.13.500.v20250519-0741.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.engine' version='2.10.500.v20250516-0523'>
+      <properties size='2'>
+        <property name='artifact.size' value='247838'/>
+        <property name='download.size' value='247838'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.engine_2.10.500.v20250516-0523.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.engine_2.10.500.v20250516-0523.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.genericeditor' version='1.3.600.v20250426-1535'>
+      <properties size='2'>
+        <property name='artifact.size' value='197109'/>
+        <property name='download.size' value='197109'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.genericeditor_1.3.600.v20250426-1535.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.genericeditor_1.3.600.v20250426-1535.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.epp.package.jee' version='4.36.0.20250605-1300'>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.epp.package.jee_4.36.0.20250605-1300/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.epp.package.jee_4.36.0.20250605-1300'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.console' version='3.14.300.v20250509-1251'>
+      <properties size='2'>
+        <property name='artifact.size' value='281513'/>
+        <property name='download.size' value='281513'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.console_3.14.300.v20250509-1251.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.console_3.14.300.v20250509-1251.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.egit.ui' version='7.3.0.202506031305-r'>
+      <properties size='2'>
+        <property name='artifact.size' value='4122102'/>
+        <property name='download.size' value='4122102'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.egit.ui_7.3.0.202506031305-r.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.egit.ui_7.3.0.202506031305-r.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.ide' version='3.22.600.v20250523-1502'>
+      <properties size='2'>
+        <property name='artifact.size' value='2755937'/>
+        <property name='download.size' value='2755937'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.ui.ide_3.22.600.v20250523-1502.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.ui.ide_3.22.600.v20250523-1502.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.java.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='167460'/>
+        <property name='download.size' value='167460'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.java.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.java.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.touchpoint.natives' version='1.5.600.v20250519-0525'>
+      <properties size='2'>
+        <property name='artifact.size' value='93565'/>
+        <property name='download.size' value='93565'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.touchpoint.natives_1.5.600.v20250519-0525.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.touchpoint.natives_1.5.600.v20250519-0525.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.debug.core' version='3.23.0.v20250509-1924'>
+      <properties size='2'>
+        <property name='artifact.size' value='418446'/>
+        <property name='download.size' value='418446'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.debug.core_3.23.0.v20250509-1924.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.debug.core_3.23.0.v20250509-1924.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.frameworkadmin' version='2.3.400.v20250515-0513'>
+      <properties size='2'>
+        <property name='artifact.size' value='41529'/>
+        <property name='download.size' value='41529'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.frameworkadmin_2.3.400.v20250515-0513.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.frameworkadmin_2.3.400.v20250515-0513.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.debug.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='41099'/>
+        <property name='download.size' value='41099'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.debug.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.debug.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.mylyn.git.feature' version='4.7.0.v20250326-1000'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.mylyn.git.feature_4.7.0.v20250326-1000/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.mylyn.git.feature_4.7.0.v20250326-1000'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.core.contexts' version='1.13.100.v20250122-1647'>
+      <properties size='2'>
+        <property name='artifact.size' value='60276'/>
+        <property name='download.size' value='60276'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.e4.core.contexts_1.13.100.v20250122-1647.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.e4.core.contexts_1.13.100.v20250122-1647.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.resources' version='3.22.200.v20250513-1234'>
+      <properties size='2'>
+        <property name='artifact.size' value='959390'/>
+        <property name='download.size' value='959390'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.core.resources_3.22.200.v20250513-1234.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.core.resources_3.22.200.v20250513-1234.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.reviews.core' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='174050'/>
+        <property name='download.size' value='174050'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.reviews.core_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.reviews.core_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.builds.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='351763'/>
+        <property name='download.size' value='351763'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.builds.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.builds.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.equinox.p2.rcp.feature' version='1.4.2800.v20250521-0421'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.equinox.p2.rcp.feature_1.4.2800.v20250521-0421/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.equinox.p2.rcp.feature_1.4.2800.v20250521-0421'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.jgit.ssh.apache' version='7.3.0.202506031305-r'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.jgit.ssh.apache_7.3.0.202506031305-r/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.jgit.ssh.apache_7.3.0.202506031305-r'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.mylyn.ide.feature' version='4.7.0.v20250326-1000'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.mylyn.ide.feature_4.7.0.v20250326-1000/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.mylyn.ide.feature_4.7.0.v20250326-1000'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.ide.ui' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='39857'/>
+        <property name='download.size' value='39857'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.ide.ui_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.ide.ui_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.compare.win32' version='1.3.500.v20250513-1235'>
+      <properties size='2'>
+        <property name='artifact.size' value='52351'/>
+        <property name='download.size' value='52351'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.compare.win32_1.3.500.v20250513-1235.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.compare.win32_1.3.500.v20250513-1235.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.platform' version='4.36.0.v20250528-2229'>
+      <properties size='1'>
+        <property name='download.contentType' value='application/zip'/>
+      </properties>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/features/org.eclipse.platform_4.36.0.v20250528-2229/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\features\org.eclipse.platform_4.36.0.v20250528-2229'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.updatesite' version='1.3.700.v20250323-0539'>
+      <properties size='2'>
+        <property name='artifact.size' value='108394'/>
+        <property name='download.size' value='108394'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.p2.updatesite_1.3.700.v20250323-0539.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.p2.updatesite_1.3.700.v20250323-0539.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.mylyn.wikitext.markdown' version='4.7.0.v20250326-1000'>
+      <properties size='2'>
+        <property name='artifact.size' value='83389'/>
+        <property name='download.size' value='83389'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.mylyn.wikitext.markdown_4.7.0.v20250326-1000.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.mylyn.wikitext.markdown_4.7.0.v20250326-1000.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.filesystem' version='1.11.200.v20250513-1234'>
+      <properties size='2'>
+        <property name='artifact.size' value='79030'/>
+        <property name='download.size' value='79030'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.core.filesystem_1.11.200.v20250513-1234.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.core.filesystem_1.11.200.v20250513-1234.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.codetogether.hq' version='2025.1.0.v20250117-1533'>
+      <properties size='2'>
+        <property name='artifact.size' value='2834437'/>
+        <property name='download.size' value='2834437'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/com.codetogether.hq_2025.1.0.v20250117-1533.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\com.codetogether.hq_2025.1.0.v20250117-1533.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.registry' version='3.12.400.v20250505-2005'>
+      <properties size='2'>
+        <property name='artifact.size' value='206119'/>
+        <property name='download.size' value='206119'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.equinox.registry_3.12.400.v20250505-2005.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.equinox.registry_3.12.400.v20250505-2005.jar'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.platform' version='4.36.0.v20250528-1830'>
+      <repositoryProperties size='3'>
+        <property name='artifact.folder' value='true'/>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.platform_4.36.0.v20250528-1830/'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.platform_4.36.0.v20250528-1830'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.variables' version='3.6.500.v20240702-1152'>
+      <properties size='2'>
+        <property name='artifact.size' value='39848'/>
+        <property name='download.size' value='39848'/>
+      </properties>
+      <repositoryProperties size='2'>
+        <property name='artifact.reference' value='file:/C:/javaDev/eclipse/plugins/org.eclipse.core.variables_3.6.500.v20240702-1152.jar'/>
+        <property name='file.name' value='C:\javaDev\eclipse\plugins\org.eclipse.core.variables_3.6.500.v20240702-1152.jar'/>
+      </repositoryProperties>
+    </artifact>
+  </artifacts>
+</repository>
